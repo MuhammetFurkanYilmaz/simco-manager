@@ -33,7 +33,7 @@ Basic tools are free. Some calculations need a Plus or Pro plan, unlocked throug
 
 ## Privacy
 
-Settings and game data stay in the browser. A few panels are calculated on the SimCo Manager server, which receives only the numbers that calculation needs, with an anonymous install id, and does not store them. Error reports and anonymous usage statistics are off unless the user turns them on. Cookies and passwords are never sent anywhere. The extension only reads data; it does not click, submit forms or automate gameplay.
+Settings and game data stay in the browser. A few panels are calculated on the SimCo Manager server, which receives only the numbers that calculation needs, with an anonymous install id, and does not store them. Error reports and anonymous usage statistics (which also carry finished restaurant runs, with no company or building id) are off unless the user turns them on. Cookies and passwords are never sent anywhere. The extension only reads data; it does not click, submit forms or automate gameplay.
 
 - [Privacy policy](https://api.simcomanager.dpdns.org/privacy)
 

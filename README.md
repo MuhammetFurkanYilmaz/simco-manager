@@ -39,6 +39,10 @@ Most Sim Companies players rely on **spreadsheets, calculators, and manual math*
 
 <a id="features"></a>
 
+## 📱 On your phone: SimCo Manager Web
+
+Playing in the Play Store app or a phone browser? Extensions can't run there, so the same tools are on the web: **[api.simcomanager.dpdns.org/web](https://api.simcomanager.dpdns.org/web/)**. Nothing to install; you type your company values once. Using the extension too? Feedback panel → **"Link my phone"**, then type the code on your phone.
+
 ## 🧩 Features at a Glance: Sim Companies Tools and Calculators
 
 ### 📋 Sidebar Menu

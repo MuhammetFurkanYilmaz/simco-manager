@@ -7,6 +7,7 @@
 - [Chrome Web Store](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn): Chrome, Edge, Brave, Opera, Vivaldi
 - [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/): desktop Firefox
 - [api.simcomanager.dpdns.org/get](https://api.simcomanager.dpdns.org/get): one link that opens the right store for your browser
+- [SimCo Manager Web](https://api.simcomanager.dpdns.org/web/): the same tools on phones (Play Store app, phone browsers), nothing to install
 
 Current version: 1.1.34. The stores update it automatically.
 

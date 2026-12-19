@@ -1,8 +1,9 @@
 # SimCo Manager — Sim Companies Browser Extension for Chrome & Firefox
 
-[![SimCo Manager](https://img.shields.io/badge/SimCo_Manager-v1.1.34-blue?style=for-the-badge)](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn)
+[![SimCo Manager](https://img.shields.io/chrome-web-store/v/mhfcldjjadgfcjbnijcdnfndbeemnahn?style=for-the-badge&label=SimCo%20Manager&color=blue)](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-brightgreen?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn)
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/)
+[![SimCo Manager Web](https://img.shields.io/badge/Web-Use_on_your_phone-16A34A?style=for-the-badge)](https://api.simcomanager.dpdns.org/web/)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-green?style=for-the-badge)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![12 Languages](https://img.shields.io/badge/Languages-12-orange?style=for-the-badge)](#-supported-languages)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](https://github.com/MuhammetFurkanYilmaz/simco-manager/blob/main/LICENSE)

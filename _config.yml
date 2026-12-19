@@ -4,10 +4,8 @@
 title: SimCo Manager
 tagline: Sim Companies browser extension for Chrome and Firefox
 description: >-
-  SimCo Manager is a browser extension for the online business game Sim Companies (Chrome, Edge,
-  Brave, Opera, Vivaldi and Firefox). It adds 20+ tools to the game: production and retail profit
-  calculators, a financial dashboard, VWAP market prices, contract ranking, price and chat alerts,
-  building alarms and more, in 12 languages. Core tools are free.
+  Free Sim Companies tools: retail and production profit calculators, VWAP market prices, contract
+  ranking and alerts. Browser extension for Chrome and Firefox, and a web version for your phone.
 url: https://muhammetfurkanyilmaz.github.io
 baseurl: /simco-manager
 lang: en

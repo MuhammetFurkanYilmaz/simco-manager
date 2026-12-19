@@ -45,6 +45,8 @@ Playing in the Play Store app or a phone browser? Extensions can't run there, so
 
 ## 🧩 Features at a Glance: Sim Companies Tools and Calculators
 
+Guides: [Sim Companies retail calculator](sim-companies-retail-calculator.md) · [Sim Companies production calculator](sim-companies-production-calculator.md) · [Sim Companies market prices](sim-companies-market-prices.md)
+
 ### 📋 Sidebar Menu
 
 The extension adds a slim **icon rail** to the side of Sim Companies. Each icon opens one tool panel next to the game — only one panel is open at a time, so the game stays visible. Helpers that belong to the page you are on (for example Production Helper on a production building) are highlighted automatically. Toggle the rail with the **Alt+H** keyboard shortcut; your layout persists across sessions.

@@ -4,7 +4,7 @@ description: >-
   Sim Companies market prices for every product and quality: VWAP, the last trade, price charts,
   cheap or expensive badges on the exchange, contract prices and price alerts.
 permalink: /sim-companies-market-prices/
-image: /assets/vwap-market-analysis.png
+image: /assets/exchange-chart.png
 ---
 
 # Sim Companies Market Prices and Charts
@@ -15,13 +15,17 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 
 ## What it shows
 
-- **Cheap / Expensive badges** on every exchange listing, with the difference from the VWAP of that quality
-- **Price charts** for each product, from one hour to one week per candle
+- **Cheap / Expensive badges** on exchange listings, with the difference from the VWAP of that quality
+- **Price charts** for each product, with volume: 5 minutes to 1 month per candle in the extension, with the economy phases in the background; one hour to one week on the website
 - **Every quality at once** (website): VWAP and the last trade per quality, with the contract price after your discount
-- **Price alerts** (extension): a notification when a product drops below your target price
+- **Price alerts** (extension): a sound and a notice when a product's price drops to your target while the game is open
 - **Realm statistics:** how many buildings of each kind the realm has, and the economy phase
 
 ![Sim Companies exchange with Cheap and Expensive VWAP badges next to the listing prices]({{ '/assets/vwap-market-analysis.png' | relative_url }})
+
+![Sim Companies price chart with candles, volume, economy phases and the last trade of every quality]({{ '/assets/exchange-chart.png' | relative_url }})
+
+All of this is free.
 
 ## Use it
 
@@ -34,7 +38,7 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 The volume-weighted average price: the average price of recent trades, where bigger trades count more. It is a fairer reference than the cheapest listing, which can be a single small offer.
 
 **Which realms are supported?**
-Magnates and Entrepreneurs.
+Magnates and Entrepreneurs. The Challenge realm has no charts or realm statistics.
 
 **Is SimCo Manager made by Sim Companies?**
 No. It is an independent tool and is not affiliated with Sim Companies.

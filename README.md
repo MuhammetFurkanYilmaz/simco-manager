@@ -5,464 +5,417 @@
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/)
 [![SimCo Manager Web](https://img.shields.io/badge/Web-Use_on_your_phone-16A34A?style=for-the-badge)](https://api.simcomanager.dpdns.org/web/)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-green?style=for-the-badge)](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[![12 Languages](https://img.shields.io/badge/Languages-12-orange?style=for-the-badge)](#-supported-languages)
+[![12 Languages](https://img.shields.io/badge/Languages-12-orange?style=for-the-badge)](#languages)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](https://github.com/MuhammetFurkanYilmaz/simco-manager/blob/main/LICENSE)
 [![Reddit](https://img.shields.io/badge/Reddit-Community-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/SimCompanies/comments/1y0ul3m/simco_manager_is_now_on_the_chrome_web_store_and/)
 
-**SimCo Manager is a Sim Companies extension for Chrome, Edge, Brave, Opera, Vivaldi and Firefox that adds profit calculators, market price analysis and alerts directly inside the game.**
+**SimCo Manager is a Sim Companies extension for Chrome, Edge, Brave, Opera, Vivaldi and Firefox. It puts profit calculators, price charts, contract tools and alerts right next to the game.**
 
-> **SimCo Manager** is an all-in-one companion extension for [Sim Companies](https://www.simcompanies.com/) — the popular online business simulation game. It injects **20+ powerful tools** directly into the game interface: real-time profit calculators, a full financial dashboard, VWAP market analysis, smart contract ranking, building alarms, chat intelligence, executive headhunter search, and much more — all in **12 languages**, with the core tools **free**.
+It reads the numbers of your own company, does the math and shows the answer beside the page you are on. 20+ tools, 12 languages, and the basic tools are free. On a phone, use **[SimCo Manager Web](https://api.simcomanager.dpdns.org/web/)**.
 
 [🇬🇧 English](#features) · [🇹🇷 Türkçe](#türkçe)
 
+<p align="center">
+  <img src="assets/overview.png" alt="SimCo Manager in Sim Companies: the Store Planner panel open beside the map, with the icon rail on the right" width="860">
+</p>
+
 ---
 
-## ⚡ Why use a Sim Companies extension?
+## ⚡ What it answers
 
-Most Sim Companies players rely on **spreadsheets, calculators, and manual math** to run their business. SimCo Manager eliminates that overhead entirely — it injects **real-time analysis tools directly into the game UI**, giving you an unfair advantage:
-
-| What you get | Without SimCo Manager | With SimCo Manager |
-|---|---|---|
-| **Profit Analysis** | Manual spreadsheet calculations | 📊 Instant P&L dashboard with 8 KPI cards |
-| **Market Pricing** | Check prices one by one | 📈 VWAP badges on every listing — see "Cheap" / "Expensive" at a glance |
-| **Contract Decisions** | Guess which contract is best | 🏅 Gold / Silver / Bronze auto-ranking with ROI % |
-| **Retail Optimization** | Trial and error | 🏆 Top 10 most profitable items calculated instantly |
-| **Production Planning** | Estimate costs manually | 🏭 Break-even prices + upgrade projections in one click |
-| **Market Monitoring** | Refresh the page constantly | 🔔 Price alerts + chat keyword alerts running in the background |
-| **Executive Hiring** | Browse one by one | 🔍 Global headhunter search across the entire realm |
-| **Building Timers** | Set your own phone alarm | ⏰ Browser notification when production finishes |
-| **Chat Deals** | Scroll through hundreds of messages | 💬 Filter buying/selling messages by product name |
-| **Selling Items** | Type chat messages manually | 📦 One-click sales/purchase message builder |
-
-> **20+ features** · **12 languages** · **Chrome & Firefox** · **Free core tools** · **Privacy-first (reports opt-in)**
+| Your question | The tool |
+|---|---|
+| What should my stores sell, and what is the most I can pay for it? | [Store Planner](#store-planner) |
+| Is this production worth it, and does the next level pay off? | [Production Helper](#production-helper) |
+| Is it cheaper to make the inputs or to buy them? | [Production Chain](#production-chain) |
+| Is this listing cheap? Where is the price going? | [Cheap / Expensive badges and charts](#market-prices) |
+| Is this contract worth accepting? | [Contracts](#contracts) |
+| Are my executives worth their salary, and who should train now? | [Executive Helper](#executive-helper) |
+| Where does my money go? | [Financials Helper](#financials-helper) |
 
 ---
 
 <a id="features"></a>
 
-## 📱 On your phone: SimCo Manager Web
+## 🧩 Features: Sim Companies Tools and Calculators
 
-Playing in the Play Store app or a phone browser? Extensions can't run there, so the same tools are on the web: **[api.simcomanager.dpdns.org/web](https://api.simcomanager.dpdns.org/web/)**. Nothing to install; you type your company values once. Using the extension too? Feedback panel → **"Link my phone"**, then type the code on your phone.
-
-## 🧩 Features at a Glance: Sim Companies Tools and Calculators
+**Free**, **Plus** and **Pro** show which plan a tool needs. Plus and Pro can also be [earned for free](#plans).
 
 Guides: [Sim Companies retail calculator](sim-companies-retail-calculator.md) · [Sim Companies production calculator](sim-companies-production-calculator.md) · [Sim Companies market prices](sim-companies-market-prices.md)
 
-### 📋 Sidebar Menu
+### 📋 The icon rail
 
-The extension adds a slim **icon rail** to the side of Sim Companies. Each icon opens one tool panel next to the game — only one panel is open at a time, so the game stays visible. Helpers that belong to the page you are on (for example Production Helper on a production building) are highlighted automatically. Toggle the rail with the **Alt+H** keyboard shortcut; your layout persists across sessions.
-
-<p align="center">
-  <img src="assets/menu.png" alt="SimCo Manager icon rail with one tool panel open next to the Sim Companies game" width="260">
-</p>
+A slim rail on the right side of the game. Each icon opens one panel next to the page, so the game stays visible. The helper that fits the page you are on is marked, and on wide windows it opens by itself. **Alt+H** hides and shows the rail, and the **?** in each panel explains it in a few steps.
 
 ---
 
-### 🏭 Production Helper — Sim Companies Production Profit Calculator
+<a id="production-helper"></a>
 
-Analyze production costs, profit margins, and break-even prices **before you start producing**. The panel opens with a short summary (is it profitable, profit per hour, upgrade payback) and keeps the full breakdown one click away.
+### 🏭 Production Helper — Sim Companies Production Profit Calculator · Plus
 
-- ✅ Summary first: profitable or not, market profit per hour, and whether contract or market selling earns more
-- ✅ Cost per unit and total production cost breakdown
-- ✅ Profit analysis for **Market Sell** (full transport + 4% fee) and **Contract Sell** (50% transport, no fee)
-- ✅ Break-even price thresholds for both scenarios
-- ✅ **Building upgrade projection** with the upgrade's payback time
+Type a quantity on a production building's page and see the result before you start.
+
+- ✅ Profitable or not, profit per hour, and whether the **exchange or a contract** earns more
+- ✅ Cost per unit, margin and **break-even price** for both (exchange: full transport and the 4% fee; contract: half the transport, no fee)
+- ✅ **Does the next level pay off?** Payback counts the extra administration overhead the level causes
+- ✅ A note when a random event makes the product faster or slower
+- ✅ **Forest nursery:** cost, profit and growing time of a tree at every quality, and a planner with the shopping list
 
 <p align="center">
-  <img src="assets/production-helper-summary.png" alt="Sim Companies production helper summary showing a profitable production, market profit per hour, and upgrade payback in days" width="320">
+  <img src="assets/production-helper-summary.png" alt="Sim Companies production calculator: crude oil is profitable, profit per hour, and a note that upgrading does not pay off" width="320">
   &nbsp;&nbsp;
-  <img src="assets/production-helper-details.png" alt="Sim Companies production helper details with production costs, market and contract profit, break-even prices, and building upgrade projection" width="320">
+  <img src="assets/production-helper-details.png" alt="Production cost, exchange and contract profit, break-even prices and the building upgrade projection" width="320">
 </p>
 
 ---
 
-### 🔗 Production Chain <sup>🆕</sup>
+<a id="production-chain"></a>
 
-Plan **vertical integration**: pick a product and see which of its inputs are cheaper to make yourself than to buy, and how many building levels the whole chain needs.
+### 🔗 Production Chain · Pro
 
-- ✅ Profit per day per building level, using your own mines' abundance and the game's quality rule
-- ✅ **Optimum level** — how many levels of which building to add, and the whole levels each input building needs, before the extra admin overhead of the whole chain eats the gain; held to 20% of yesterday's exchange volume
-- ✅ Make or buy for every input, with the saving per unit; tap to switch
-- ✅ Speaks the game's language and names the building that makes each input
+Pick a product and see which inputs are cheaper to make than to buy.
+
+- ✅ Profit a day per building level, for the product and for the whole chain
+- ✅ **Make or buy** for every input, with the difference per unit; tap to switch
+- ✅ **Optimum level:** how many levels to add before the extra administration overhead eats the gain, held to 20% of yesterday's exchange volume
+- ✅ Uses your own mines' abundance, overhead and production bonus
 
 <p align="center">
-  <img src="assets/production-chain.png" alt="Sim Companies production chain planner showing profit per building level, the optimum level, and make or buy for every input" width="320">
+  <img src="assets/production-chain.png" alt="Sim Companies production chain for tablets with make or buy, cost and building levels for every input" width="320">
 </p>
 
 ---
 
-### 🛒 Retail Helper — Sim Companies Retail Profit Calculator
+### 🏆 Top Products · Pro
 
-Real-time retail profitability calculator. Shows **profit per minute**, per hour, and per day — plus live **Market Pulse** data with saturation and average retail price trends.
-
-- ✅ Profit per minute / hour / day calculations
-- ✅ Retail vs. Market sell comparison — instantly see which method wins
-- ✅ **Market Pulse indicator** — Hot, Recovery, Crowded, Falling, Stable
-- ✅ Saturation percentage with trend direction
-- ✅ Average retail price with change percentage
-- ✅ CMO in-training warning (retail margin may be reduced)
-- ✅ **Daily Supply Calculator** — daily supply need from your total levels, which are auto-filled from your own buildings of the same type
+Every product a production building can make, ranked by **exchange profit per level per hour**, with the contract profit beside it. Your phase, overhead, production bonus and levels are filled in; set the quality, the contract discount and robots yourself.
 
 <p align="center">
-  <img src="assets/retail-helper.png" alt="Sim Companies retail calculator displaying profit per minute, Market Pulse stability indicator, and saturation data" width="320">
+  <img src="assets/top-products.png" alt="Sim Companies most profitable products of an electronics factory ranked by profit per level per hour" width="320">
 </p>
 
 ---
 
-### 🏆 Top Retail Calculator
+<a id="store-planner"></a>
 
-Find the **most profitable retail products** for any store type. Calculates the top 10 items ranked by **PPHPL** (Profit Per Hour Per Level) — the gold standard metric for retail optimization.
+### 🛠️ Store Planner — what to sell and what to pay · Pro
 
-- ✅ **10 store types** — Grocery, Gas Station, Fashion, Car Dealership, Electronics, Hardware, Xmas market, Spring market, Halloween market, Beach market
-- ✅ Quality sweep (Q0–Q9) for maximum accuracy
-- ✅ **Auto-filled from your company** — Economy Phase, Admin Overhead % (including your COO's effect), Sales Bonus % (including your CMO's effect, read from the "Team impact" on your Executives page) and total levels for the selected building type
-- ✅ **"Auto-fill from my company"** button to refresh the values; type into any field to use your own number instead
-- ✅ Metrics: Profit/Day, Revenue/Day, Units/Hr, Units/Day, Cost, Price, PPHPL
-- ✅ Click any result row to auto-load it in Retail Helper
+Reads your own stores and does the planning: nothing to type.
+
+- ✅ The **5 best products** for each kind of store you own, with profit per hour per level
+- ✅ **Max:** the most you can pay for a product before you lose money
+- ✅ **Shopping list** for the days you choose, less what is in stock, with a ready buying message
+- ✅ **Best / Profitable / Loss marks** on incoming contracts, exchange listings and chat offers
+- ✅ **What-if simulator** for any of the 10 store types: every product and quality, with your own cost, price and discount
 
 <p align="center">
-  <img src="assets/top-retail-calculator.png" alt="Sim Companies top retail PPHPL calculator showing most profitable products ranked by profit per hour per level for grocery store" width="320">
+  <img src="assets/store-planner.png" alt="Sim Companies store planner with the best products to sell, the highest price to pay, and a shopping list" width="340">
 </p>
 
 ---
 
-### 🎛️ Products Simulator
+### 🛒 Retail Helper — Sim Companies Retail Profit Calculator · Free
 
-Compare **every product a store can sell** side by side. Pick a building type, economy phase and total levels, and the simulator lists each product with its **best quality and profit/day** right in the row — expand a product to see every quality with Unit Cost, Selling Price, Units/Hr, Units/Day, Gross Revenue, Profit/Day and PPHPL.
+Type a price and a quantity on your store's page and see if the sale makes money.
 
-- ✅ Same **auto-fill** as Top Retail (phase, admin overhead, sales bonus, total levels) with manual override
-- ✅ Edit cost or selling price per quality to test your own scenarios; **Reset All** brings back the defaults
-- ✅ Optional discount % for what-if pricing
+- ✅ Total profit, profit per minute and per hour, and how long the sale takes
+- ✅ **Store or exchange?** Which one earns more, and by how much
+- ✅ **Daily Supply Calculator:** how many units all your stores of this type sell in a day
+- ✅ **Market Pulse** (Plus): saturation and average retail price with their trend
+- ✅ A note when executives in training lower your margin
 
 <p align="center">
-  <img src="assets/products-simulator.png" alt="Sim Companies products simulator listing each product with its best quality and profit per day, with an expanded per-quality table" width="320">
+  <img src="assets/retail-helper.png" alt="Sim Companies retail calculator warning that a price loses money and that the exchange would earn more, with daily supply and Market Pulse" width="320">
 </p>
 
 ---
 
-### 💰 Financials Helper — Full P&L Dashboard
+<a id="market-prices"></a>
 
-The most comprehensive **financial dashboard** available for Sim Companies. A complete P&L statement, cash flow tracking, balance sheet snapshot, financial health ratios, and intelligent alerts — all in one panel.
+### 📈 Cheap and Expensive Badges — Sim Companies Market Prices · Free
 
-- ✅ **8 KPI cards**: Revenue, Gross Profit, Operating Profit, Net Profit, Cash Change, Cash Balance, A/R Estimate, Inventory
-- ✅ **Period selection**: Current (the game's accounting day so far), Day, Week, Month — with period-over-period comparison (delta + %)
-- ✅ **Compact vs. Expanded view** toggle
-- ✅ **Expanded view** includes:
-  - P&L Summary with Direct Costs, Operating Overhead, Non-Operating
-  - Sales Channels breakdown (Retail, Contracts, Market, Other)
-  - Cost Buckets breakdown (Production, Wages, Market Buy, Fees, Construction)
-  - Cash Movement (Inflows, Outflows, Opening/Closing)
-  - Balance Sheet Snapshot (Assets, Equity, Liabilities, Rank)
-  - Financial Health Ratios (Gross/Operating/Net Margin, Current Ratio, Debt/Assets)
-  - Top Drivers analysis (biggest income/expense changes)
-  - Recent Transaction history with filter
-- ✅ **Smart Alerts** (cash drain, liquidity warnings, operating loss, high inventory)
-- ✅ Copy dashboard to clipboard
-- ✅ Auto-refreshes every 5 minutes
+Exchange listings are compared with the **volume-weighted average price (VWAP)** of the same quality. A green badge is cheaper than average, a red one more expensive. Click a badge for the numbers.
 
 <p align="center">
-  <img src="assets/financials-helper.png" alt="Sim Companies financial dashboard showing Revenue, Gross Profit, Operating Profit, Net Profit, Cash Change, Cash Balance, A/R estimate, Inventory value, and smart alert system" width="320">
+  <img src="assets/vwap-market-analysis.png" alt="Sim Companies exchange with Cheap and Expensive badges next to the prices and the VWAP comparison open" width="640">
+</p>
+
+### 📉 Exchange Charts · Free
+
+The chart button beside the order book opens a large price chart.
+
+- ✅ Candles or a line, from 5 minutes to 1 month, for every quality from Q0 to Q12
+- ✅ Volume, average price, moving averages, and **economy phases in the background**
+- ✅ The last trade and yesterday's average of every quality in one table
+- ✅ Zoom with the mouse wheel, download as CSV
+
+<p align="center">
+  <img src="assets/exchange-chart.png" alt="Sim Companies price chart with candles, volume, economy phases and the last trade of every quality" width="720">
 </p>
 
 ---
 
-### 📈 VWAP Market Analysis — Sim Companies Market Prices
+<a id="contracts"></a>
 
-See instantly whether a market listing is **overpriced or underpriced** compared to the Volume-Weighted Average Price (VWAP). Color-coded badges appear directly on exchange listings.
+### 🤝 Contracts
 
-- ✅ **"Expensive +X%"** (red) and **"Cheap -X%"** (green) badges on every listing
-- ✅ Click any badge to see a detailed popover: Selling Price, Quality-specific VWAP Average, and Difference %
-- ✅ Data sourced from SimcoTools API for accuracy
-- ✅ Works on all exchange/market pages
-- ✅ Updates automatically when you browse different products
+#### Incoming contracts
+
+- ✅ How much cheaper or dearer the offer is than the average or the lowest exchange price (Free)
+- ✅ What it earns in your stores: per unit, in total and per hour. With several good offers, the first is marked **Best**, the others **#2**, **#3** (Plus)
 
 <p align="center">
-  <img src="assets/vwap-market-analysis.png" alt="Sim Companies exchange page showing VWAP market analysis with Expensive and Cheap badges next to listing prices with detailed popover showing selling price vs quality-specific VWAP average" width="600">
+  <img src="assets/incoming-contracts.png" alt="Sim Companies incoming contract with the price difference to the market, store profit per unit and per hour, and the Store Planner's Best mark (Pro)" width="760">
+</p>
+
+#### Outgoing contracts · Free
+
+While the game's contract form is open: fill in the market price less 0–5%, or your **last contract price** at that quality, and see revenue, costs, profit and margin.
+
+<p align="center">
+  <img src="assets/outgoing-contracts.png" alt="Profit calculator for an outgoing Sim Companies contract with revenue, sourcing, transport, profit and margin" width="360">
+</p>
+
+#### Contract Customers and Suppliers · Free
+
+Your regular buyers and sellers in one list.
+
+- ✅ Product, quality, amount and price per customer; **split amounts** such as `4x250` show how many parts are sent
+- ✅ The amount turns red when your stock does not cover it
+- ✅ **Contract** opens the game's form and fills it in; you check it and press Send
+- ✅ **Suppliers:** who usually sends what, what came today, and who is overdue
+- ✅ Ready chat messages for both
+
+<p align="center">
+  <img src="assets/contract-customers.png" alt="Contract Customers list with product, quality, amount and discount for each regular buyer" width="720">
+</p>
+
+<p align="center">
+  <img src="assets/contract-suppliers.png" alt="Suppliers tab with the usual delivery, today's delivery, last price and waiting offers" width="720">
+</p>
+
+#### Sales Office Planner · Free
+
+What your open sales office orders need, the most you can pay per unit at each quality, and a ready buying message. Matching incoming offers show what they earn for your orders.
+
+---
+
+### 🏛️ Government Orders · Plus
+
+Every order that takes bids or is being delivered: what it needs, the time left, what the goods cost on the exchange, and the lowest, median and highest multiplier awarded so far. Goods you can make yourself are marked.
+
+<p align="center">
+  <img src="assets/government-orders.png" alt="Sim Companies government orders with required goods, exchange value and awarded multipliers" width="320">
 </p>
 
 ---
 
-### 🔨 Building Auction Valuator <sup>🆕</sup>
+### 🔨 Auction Valuator · Pro
 
-Know what an auctioned building is worth before you bid. Every card in the auction list shows **what it would cost to build yourself and how long that takes**, and the auction page adds a full valuation.
-
-- ✅ Badges in the auction list: build cost and build time for each building
-- ✅ Your bid compared with scrap value and the cost of building it yourself
-- ✅ Time saved and worst-case loss at your max bid
-- ✅ **Retail payback** — how many days the store needs to earn back your bid, using your Products Simulator settings
+- ✅ In the auction list: what each building costs to build yourself and the build time you save
+- ✅ On an auction's page: your bid rated against scrap value and build cost, worst-case loss, and **payback in days** for stores
 
 <p align="center">
-  <img src="assets/auction-list.png" alt="Sim Companies building auctions list with build cost and build time badges on every building" width="600">
+  <img src="assets/auction-list.png" alt="Sim Companies building auctions with build cost and time saved on every building" width="540">
   &nbsp;&nbsp;
-  <img src="assets/auction-valuator.png" alt="Sim Companies building auction valuator comparing the bid with scrap value and build cost, with time saved and retail payback in days" width="420">
+  <img src="assets/auction-valuator.png" alt="Auction valuator rating a bid as cheap, with time saved, scrap value, worst-case loss and payback" width="300">
 </p>
 
 ---
 
-### 🏛️ Government Orders <sup>🆕</sup>
+<a id="financials-helper"></a>
 
-See the week's government orders in one panel: what each order needs, the delivery deadline, and what the goods are worth on the exchange compared with the government's base value.
+### 💰 Financials Helper · Free
+
+Opens with one line: profitable or not, and the change from the period before. Details hold the rest.
+
+- ✅ **Current** accounting day, last **day** or last **week**
+- ✅ Revenue, gross, operating and net profit, cash change and balance, receivables, inventory
+- ✅ Expanded: P&L, cash movement, balance sheet, ratios, biggest changes, transactions, sales mix
+- ✅ Warnings for losses, draining cash, high inventory and high wages
+- ✅ Import the game's CSV files for a longer history
 
 <p align="center">
-  <img src="assets/government-orders.png" alt="Sim Companies government orders panel listing each order's required goods, delivery deadline, and exchange value" width="320">
+  <img src="assets/financials-helper.png" alt="Sim Companies financial dashboard with net profit, revenue, cash change and eight key figures" width="320">
 </p>
 
 ---
 
-### 🔔 Market Alerts
+<a id="executive-helper"></a>
 
-Set price alerts for any product and quality level. The extension monitors market prices **in the background** and notifies you when prices drop below your target.
+### 👔 Executive Helper · Free
 
-- ✅ Monitor up to **2 products** simultaneously
-- ✅ Select specific quality levels (Q0–Q5)
-- ✅ Live current price tracking with last-checked timestamps
-- ✅ States: Monitoring, Triggered, Stopped
-- ✅ Checks every 2 minutes automatically
-- ✅ Persisted across sessions
-
-<p align="center">
-  <img src="assets/market-alerts.png" alt="Sim Companies market price alerts monitoring products with target prices and current market prices with live tracking" width="320">
-</p>
-
----
-
-### ⏰ Building Alarms
-
-Never miss a production cycle again. Set alarms for any building and receive a **browser notification** the moment production finishes — no need to keep checking the game.
-
-- ✅ **🔔 button** injected directly on the map next to building timers
-- ✅ Chrome notification when production completes
-- ✅ View and manage all active alarms in the sidebar
-- ✅ Cancel alarms individually with one click
-- ✅ Auto-cleanup of expired alarms
+- ✅ **What now?** Up to three next steps: who to train and in what, who to move, when to look for a successor
+- ✅ **Worth their salary?** What your team saves a day in administration overhead, and each executive's net a day
+- ✅ **Train or dismiss?** Advice for staff, from how much each training really added
+- ✅ Countdown to the next organic growth and who is eligible
+- ✅ HR feedback turned into skill values, and a verdict on competitor offers
 
 <p align="center">
-  <img src="assets/building-alarms-map.png" alt="Sim Companies map view with building alarm bell button next to production timer for instant alarm setting" width="320">
+  <img src="assets/executive-helper.png" alt="Sim Companies executive helper with next steps and what each executive earns after salary" width="320">
   &nbsp;&nbsp;
-  <img src="assets/building-alarms-sidebar.png" alt="Sim Companies building alarms sidebar panel showing active alarms list with building names, finish times, and cancel buttons" width="220">
+  <img src="assets/executive-helper-growth.png" alt="Executive helper growth tab with advice for staff and the organic growth countdown" width="320">
+</p>
+
+### 🔍 Global Executive Search · Free
+
+A button on the Executives page searches the whole realm by name and role, sorted by age or name, with each executive's employer.
+
+<p align="center">
+  <img src="assets/global-executive-search.png" alt="Sim Companies global executive search with name, age, role and employer" width="640">
 </p>
 
 ---
 
-### 💬 Chat Filter — Search & Alerts
+### 🔔 Alerts · Free
 
-#### 🔍 Chat Search
-
-Search the global chat rooms for **buying** or **selling** messages by product name and quality. Scans up to **500 messages** or **8 hours** of chat history to find the best deals.
+- ✅ **Price alerts:** a sound and a notice in the game when a product's price drops to your target. Up to 2 alerts, checked every 2 minutes while the game is open
+- ✅ **Building alarms:** click the bell beside a building's timer on the map and get a browser notification when it finishes
 
 <p align="center">
-  <img src="assets/chat-filter-search-buying.png" alt="Sim Companies chat filter search mode filtering buying messages for products in Sales chat room" width="320">
+  <img src="assets/market-alerts.png" alt="Sim Companies price alert monitoring tablets with target price and current price" width="300">
   &nbsp;&nbsp;
-  <img src="assets/chat-filter-search-selling.png" alt="Sim Companies chat filter search mode filtering selling messages for products" width="320">
-</p>
-
-#### ⚡ Chat Alerts
-
-Set keyword-based alerts on specific chat rooms. Get notified when someone posts a message matching your keywords — **never miss a deal again**. Supports up to 2 simultaneous alerts with company name filtering.
-
-<p align="center">
-  <img src="assets/chat-filter-alerts.png" alt="Sim Companies chat filter alerts mode showing triggered alert for buying keyword in Sales chat room" width="320">
-</p>
-
----
-
-### 👔 Executive Helper
-
-Track your **Organic Growth timer** and see which executives are eligible for the next roll — all without navigating away from your current page.
-
-- ✅ Organic Growth countdown timer (14:00 UTC daily)
-- ✅ Eligible executives list
-- ✅ Skills breakdown (Management, Communication, Technology)
-- ✅ HR assessment with detailed skill analysis
-- ✅ Training status awareness (COO/CMO effects)
-
-<p align="center">
-  <img src="assets/executive-helper.png" alt="Sim Companies executive helper showing Organic Growth countdown timer and eligible executives with skill breakdown" width="320">
-</p>
-
----
-
-### 🔍 Global Executive Search (Headhunter)
-
-Search for executives across the **entire realm** without leaving the game. Find the perfect COO, CFO, CMO, or CTO for your company with advanced filtering and sorting.
-
-- ✅ Search by **name**, **position** (COO/CFO/CMO/CTO/Staff), and **max age**
-- ✅ Sort by age (oldest/youngest) or name
-- ✅ Paginated results (50 per page)
-- ✅ Shows current employer for each executive
-- ✅ Injected directly on the Executives page
-
-<p align="center">
-  <img src="assets/headhunter.png" alt="Sim Companies global executive headhunter search panel showing filters for name, position, max age, and paginated results table with executive details" width="600">
-</p>
-
----
-
-### 🤝 Smart Contract Management
-
-#### Incoming Contracts — Intelligent Ranking
-
-Incoming contracts are automatically ranked with **Gold ⭐, Silver, and Bronze** badges based on profitability. Stop guessing — see at a glance which contracts are worth accepting.
-
-- ✅ Price comparison (cheaper / same / more expensive with %), against the VWAP or the lowest market price — click the badge to switch
-- ✅ Retail Gross profit estimate (quality-adjusted)
-- ✅ ROI percentage and Daily Profit estimation
-- ✅ "Accept Recommended" badge on rank #1
-- ✅ Insufficient cash warning
-
-<p align="center">
-  <img src="assets/incoming-contracts.png" alt="Sim Companies incoming contracts ranked with gold, silver, and bronze badges showing market price comparison, retail gross, and ROI percentage">
-</p>
-
-#### Outgoing Contracts — Profit Calculator
-
-When sending contracts, the extension injects a **profit calculator** directly into the contract dialog. Set a market discount, auto-fill the price, and see all financials instantly.
-
-- ✅ Market discount % input with auto-price fill
-- ✅ **Last contract price** you sent at the same quality, with a Fill button
-- ✅ Revenue, Sourcing, Transport, Profit, and Profit Margin display
-
-<p align="center">
-  <img src="assets/outgoing-contracts.png" alt="Sim Companies outgoing contract dialog with injected profit calculator showing Revenue, Sourcing, Transport costs, and Profit with margin percentage">
-</p>
-
----
-
-### 📦 Message Builders
-
-#### Warehouse & Sales Message Builder
-
-Select products from your warehouse, set a margin percentage, and generate a **ready-to-paste sales message** for the chat — with product emoji codes, quantities, quality, and prices. Includes live market price checking.
-
-<p align="center">
-  <img src="assets/warehouse-and-sales-message-builder.png" alt="Sim Companies warehouse page with Sales Message Builder showing selected products, margin settings, and generated sales chat message">
-</p>
-
-#### Purchase Builder
-
-Select products you want to buy, set quantities, quality, and price — then generate a formatted purchase message. Includes market price lookup and contract toggle (buyer pays no transport fee).
-
-<p align="center">
-  <img src="assets/buying-message-builder.png" alt="Sim Companies Purchase Builder with product selection, quantity and quality settings, margin control, and generated buying chat message">
-</p>
-
-#### Building Upgrade Message Builder
-
-When upgrading buildings, the extension shows the **exchange purchase cost**, warehouse resource usage, cost savings, and generates a ready-to-paste buying message for all missing resources. Pick a **target level** to plan several upgrades at once: materials and total downtime are added up for you.
-
-<p align="center">
-  <img src="assets/building-upgrade-message-builder.png" alt="Sim Companies building upgrade dialog showing required resources, exchange prices, cost comparison, and generated buying message">
-</p>
-
----
-
-### ⏱️ Time-to-Level-Up Calculator
-
-See your **XP/hour**, remaining XP, and estimated time to reach the next level — displayed directly in the game's top bar. Never wonder "how long until I level up?" again.
-
-<p align="center">
-  <img src="assets/time-to-level-up-calculator.png" alt="Sim Companies level up calculator showing XP per hour rate, remaining XP, and estimated hours to level up">
-</p>
-
----
-
-### 🏗️ Realm Stats
-
-View **building distribution statistics** for your entire realm, right from the landscape (map) page. See which buildings are most and least popular, and check the current economy phase at a glance.
-
-- ✅ Total buildings count for the realm
-- ✅ **Economy phase badge** — Boom 🚀, Normal ⚖️, or Recession 📉
-- ✅ Building distribution with proportional bar charts
-- ✅ Search filter + sort (Most Built, Least Built, Name A-Z, Z-A)
-
-<p align="center">
-  <img src="assets/realm-stats.png" alt="Sim Companies realm stats panel on landscape page showing building distribution bar charts, total building count, and economy phase indicator" width="500">
-</p>
-
----
-
-### 🎨 Dark & Light Mode Support
-
-SimCo Manager **automatically adapts** to your Sim Companies theme. Whether you prefer dark mode or light mode, every panel, badge, and tooltip looks perfect.
-
-<p align="center">
-  <img src="assets/dark-mode.png" alt="SimCo Manager in dark mode showing sidebar and financial dashboard with full dark theme compatibility" width="420">
+  <img src="assets/building-alarms-map.png" alt="Bell next to a building's timer on the Sim Companies map" width="240">
   &nbsp;&nbsp;
-  <img src="assets/light-mode.png" alt="SimCo Manager in light mode showing sidebar and financial dashboard with full light theme compatibility" width="420">
+  <img src="assets/building-alarms.png" alt="Building alarms list with finish times" width="300">
+</p>
+
+### 💬 Chat Filter · Free
+
+- ✅ **Search:** buying or selling messages for a product, up to 8 hours back
+- ✅ **Alerts:** a notice when a message in a room matches your keywords, up to 2 alerts, while the game is open
+
+<p align="center">
+  <img src="assets/chat-filter-search.png" alt="Sim Companies chat search listing selling messages for construction units" width="320">
 </p>
 
 ---
 
-### 👑 Supporter Theme (free)
+### 📦 Message Builders · Free
 
-Like the extension? Paste a short line about SimCo Manager into your **Company Description**, press **"Verify & Unlock Supporter Theme"** under your description, and an exclusive Supporter Theme is unlocked — for free. Keep the text in your description to keep the theme. The support text also earns **free Pro days**: every 4 days the text is seen on your profile give you one free Pro day. To count those days, the SimCo Manager server reads your company's public profile (the same page every player can open) about once a day. Paid support on Patreon is optional.
+**Sales:** tick goods in your warehouse, set a margin and copy the message. A button on each product compares your cost with the exchange price.
+
+<p align="center">
+  <img src="assets/sales-message-builder.png" alt="Sim Companies sales message builder in the warehouse with margin, prices and the finished message" width="560">
+</p>
+
+**Purchases:** on a building's page, **+Reqs** adds a product's inputs, or only what your warehouse lacks.
+
+<p align="center">
+  <img src="assets/purchase-builder.png" alt="Sim Companies purchase message builder with quantity, quality and price" width="640">
+</p>
+
+**Building upgrades:** a buying message for the missing materials, right in the upgrade window. With Plus, plan up to 20 levels ahead and see the payback.
+
+<p align="center">
+  <img src="assets/building-upgrade.png" alt="Sim Companies upgrade window with a target level, material cost, downtime and a buying message" width="360">
+</p>
 
 ---
 
-### 🔄 Update Notifications
+### ⏱️ Time to Level Up · Free
 
-- **Automatic updates** — The Chrome Web Store and Firefox Add-ons keep SimCo Manager up to date for you.
-- **What's New card** — After updating, a card lists what's **New**, **Improved** and **Fixed**, with a link to the full release notes.
+XP per hour, XP remaining and the time to your next level, under your level in the top bar.
+
+<p align="center">
+  <img src="assets/time-to-level-up.png" alt="Sim Companies level up calculator with XP per hour, remaining XP and time to level" width="260">
+</p>
+
+### 🏗️ Realm Stats · Free
+
+On the map page: how many of each building the realm has, the economy phase, how long it has lasted and when it can change next.
+
+<p align="center">
+  <img src="assets/realm-stats.png" alt="Sim Companies realm statistics with building counts and the economy phase" width="320">
+</p>
+
+### 🎨 Dark and light
+
+The panels use the game's own look and follow its dark or light theme.
+
+<p align="center">
+  <img src="assets/dark-mode.png" alt="Store Planner in dark mode" width="300">
+  &nbsp;&nbsp;
+  <img src="assets/light-mode.png" alt="Store Planner in light mode" width="300">
+</p>
 
 ---
+
+## 📱 On your phone: SimCo Manager Web
+
+The extension is for computers and can't run in the game's Play Store app, so most of the tools are also on the web: **[api.simcomanager.dpdns.org/web](https://api.simcomanager.dpdns.org/web/)**. Nothing to install.
+
+- ✅ Prices and charts, retail and production calculators, contracts, executives, realm stats and more
+- ✅ Type your company values once, or link the extension: **Send me feedback → Settings → Link my phone**, then enter the code on your phone. Your plan and company values come along
+- ✅ Alerts, building alarms and chat search are only in the extension
+
+<p align="center">
+  <img src="assets/web-phone.png" alt="SimCo Manager Web on a phone: Sim Companies exchange prices, a product's price chart and realm statistics" width="780">
+</p>
+
+---
+
+<a id="plans"></a>
+
+## 🎁 Plans, and Pro for free
+
+| Plan | What it opens |
+|---|---|
+| **Free** | Retail Helper, price badges and charts, Contract Customers and Suppliers, Sales Office Planner, Financials, Executives, alerts, chat search, message builders, realm stats |
+| **Plus** | Production Helper, nursery planner, Market Pulse, store profit on incoming contracts, Government Orders, upgrade plans |
+| **Pro** | Everything in Plus, and Store Planner, Production Chain, Top Products, Auction Valuator |
+
+Three ways to get Pro without paying (the **Free Pro** button in the rail):
+
+* **Trial:** your company gets 3 days of Pro, once, when you first install the extension, or 7 days with a friend's invite link.
+* **Support line:** paste a short line about SimCo Manager into your company description. The first time gives one Pro day right away, then one day for every 4 days it stays, up to 7 days a month. It also turns on the **Supporter Theme**. To count the days, the server reads your company's public profile about once a day.
+* **Invite friends:** the link in your support line is your own. Every player who installs through it and keeps playing gives you **3 Pro days**, with no limit.
+
+Plus and Pro are also on [Patreon](https://patreon.com/Furkan1).
+
+---
+
+<a id="languages"></a>
 
 ## 🌍 Supported Languages
 
-SimCo Manager supports **12 languages** with full UI translation. The extension **automatically detects** your Sim Companies language setting — no configuration needed.
-
-| Language | Code | Language | Code |
-|----------|------|----------|------|
-| 🇬🇧 English | `en` | 🇪🇸 Spanish | `es` |
-| 🇹🇷 Turkish | `tr` | 🇵🇹 Portuguese | `pt` |
-| 🇩🇪 German | `de` | 🇵🇱 Polish | `pl` |
-| 🇫🇷 French | `fr` | 🇨🇿 Czech | `cs` |
-| 🇮🇹 Italian | `it` | 🇯🇵 Japanese | `ja` |
-| 🇨🇳 Chinese (Simplified) | `zh_CN` | 🇹🇼 Chinese (Traditional) | `zh_TW` |
+The extension follows the language of your game: 🇬🇧 English · 🇹🇷 Turkish · 🇩🇪 German · 🇫🇷 French · 🇮🇹 Italian · 🇪🇸 Spanish · 🇵🇹 Portuguese · 🇵🇱 Polish · 🇨🇿 Czech · 🇯🇵 Japanese · 🇨🇳 Chinese (Simplified) · 🇹🇼 Chinese (Traditional)
 
 ---
 
 ## 📥 Install the Sim Companies Extension (Chrome & Firefox)
 
-> 📦 SimCo Manager is on the official stores. Install it from there and it updates itself.
-
 | Browser | Install |
 | :--- | :--- |
 | Chrome, Edge, Brave, Opera, Vivaldi | **[Chrome Web Store](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn)** |
 | Firefox (desktop) | **[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/)** |
+| Phone | **[SimCo Manager Web](https://api.simcomanager.dpdns.org/web/)**, nothing to install |
 
-One link for every browser: **[api.simcomanager.dpdns.org/get](https://api.simcomanager.dpdns.org/get)** sends you to the right store.
+One link to share: **[api.simcomanager.dpdns.org/get](https://api.simcomanager.dpdns.org/get)** has the buttons for all of them.
 
-After installing, go to [simcompanies.com](https://www.simcompanies.com/): you'll see the SimCo Manager icon rail on the side!
+After installing, open [simcompanies.com](https://www.simcompanies.com/): the icon rail is on the right. The store keeps the extension up to date, and a card shows what changed after an update.
 
-### Coming from the GitHub version?
-
-GitHub downloads ended with v1.1.34. To switch:
-
-1. **Remove the old version** so you don't run two copies: `chrome://extensions` (or `about:debugging` in Firefox) → SimCo Manager → **Remove**.
-2. **Install from the store** link above.
-3. **Set it up again:** the store version is a new install, so settings, alerts and saved data don't carry over. Patreon supporters press **Link my Patreon** once more; the support text only needs to be verified again on your company profile.
+**Still on the old GitHub version?** Remove it first (`chrome://extensions` → SimCo Manager → **Remove**), then install from the store. Settings and alerts do not carry over. Patreon supporters press **Link my Patreon** again; for the support text, copy the new line from the **Free Pro** window.
 
 ---
 
-## 🔒 Permissions & Security Explained
+## 🔒 Permissions and Privacy
 
-To provide the most advanced analytical experience, SimCo Manager utilizes specific browser permissions and industry-standard security practices. We believe in absolute transparency:
-
-- **`storage`**: Your settings (Dark/Light theme, market alert thresholds, layouts), alarms and caches are saved in the browser's extension storage on your device.
-- **`alarms` / `notifications`**: Building Alarms remind you when a construction or production finishes.
-- **Host permissions**: only `simcompanies.com` (the game), `api.simcotools.com` (community market data) and `api.simcomanager.dpdns.org` (the extension's own server for calculations, premium and feedback).
-- **Domain Specific Content Scripts (`simcompanies.com`)**: The extension injects its UI overlay scripts ONLY into `simcompanies.com` (the main game). **No other websites are injected or tracked.**
-- **Server-side calculations**: the formulas of the paid panels run on the SimCo Manager server; the extension sends the game numbers a calculation needs and gets numbers back (no remote code). See the privacy policy for exactly what is sent.
-- **Reads, never plays** — the extension reads the game pages you open and the game's own API at `simcompanies.com`, using your existing login in the browser (your own company data plus public game data). It does **not** automate any gameplay actions.
-- **Opt-in reports** — error reports and anonymous usage statistics are off until you turn them on; feedback is sent only when you press Send. Your cookies and passwords are never sent anywhere. Full details: **[privacy policy](https://api.simcomanager.dpdns.org/privacy)**.
+- **It reads, you play.** The extension reads the game pages you open and the game's own data with your existing login. It can open a form and fill it in when you press its button, but it never sends, buys, sells or accepts anything.
+- **Sites:** it runs only on `simcompanies.com`. It also talks to its own server (`api.simcomanager.dpdns.org`) and to `api.simcotools.com` for market prices, realm statistics, economy phases and the executive search.
+- **`storage`** keeps your settings, alerts and caches in your browser. **`alarms`** and **`notifications`** are for building alarms and for retrying requests.
+- **Calculations** of some panels run on the server. It gets the game numbers a calculation needs and an anonymous install id, and does not keep them. If you link your phone, your company values are saved on the server so the site can show them; you can delete them.
+- **The Pro trial** sends your company's id and name, because each company gets it once.
+- **Error reports and usage statistics are off** until you turn them on. The statistics also carry game data such as sales, contracts and restaurant runs, with no company, building or player id.
+- Your game cookies and passwords are never sent anywhere. Full details: **[privacy policy](https://api.simcomanager.dpdns.org/privacy)**.
 
 ---
 
 ## 💬 Community & Support
 
-- 🗨️ **Reddit** — [Join the discussion on r/SimCompanies](https://www.reddit.com/r/SimCompanies/comments/1y0ul3m/simco_manager_is_now_on_the_chrome_web_store_and/)
-- 🐛 **Bug Reports** — use the feedback panel in the extension (or [open an issue on GitHub](https://github.com/MuhammetFurkanYilmaz/simco-manager/issues))
-- ❤️ **Support Development** — [Support on Patreon](https://patreon.com/Furkan1)
+- 🐛 **Questions, bugs, ideas:** the **Send me feedback** panel in the extension; replies arrive in its inbox. Or [open an issue on GitHub](https://github.com/MuhammetFurkanYilmaz/simco-manager/issues)
+- 🗨️ **Reddit:** [the thread on r/SimCompanies](https://www.reddit.com/r/SimCompanies/comments/1y0ul3m/simco_manager_is_now_on_the_chrome_web_store_and/)
+- ❤️ **Support:** [Patreon](https://patreon.com/Furkan1)
 
 ---
 
@@ -471,88 +424,80 @@ To provide the most advanced analytical experience, SimCo Manager utilizes speci
 <details>
 <summary><strong>What is SimCo Manager?</strong></summary>
 <br>
-SimCo Manager is a feature-rich browser extension for Sim Companies — the online business simulation game. It adds 20+ analysis tools directly into the game interface, including profit calculators, a financial dashboard, market VWAP analysis, contract ranking, chat filters, building alarms, and more. The core tools are free. It is the most comprehensive Sim Companies extension available, supporting 12 languages and both Chrome and Firefox browsers.
+A browser extension for Sim Companies, the online business simulation game. It adds 20+ tools next to the game: production and retail profit calculators, a store planner, price charts, contract tools, a financial dashboard, executive advice and alerts. It works in 12 languages, and a web version runs on phones.
 </details>
 
 <details>
 <summary><strong>What is the best browser extension for Sim Companies?</strong></summary>
 <br>
-SimCo Manager is an all-in-one Sim Companies extension with 20+ tools covering production, retail, finance, market prices, contracts, chat, executives and buildings in one package. It runs on Chrome, Edge, Brave, Opera, Vivaldi and Firefox, supports 12 languages, and its core tools are free. Install it from the <a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Store</a> or <a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Add-ons</a>.
+SimCo Manager covers production, retail, finance, market prices, contracts, chat, executives and buildings in one Sim Companies extension. It runs on Chrome, Edge, Brave, Opera, Vivaldi and Firefox, and its basic tools are free. Install it from the <a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Store</a> or <a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Add-ons</a>.
 </details>
 
 <details>
 <summary><strong>Is there a profit calculator for Sim Companies?</strong></summary>
 <br>
-Yes. SimCo Manager adds a production profit calculator (cost per unit, market vs. contract profit, break-even prices and upgrade payback) on every production building, and a retail profit calculator that shows profit per minute, hour and day on every store. The Top Retail Calculator ranks the 10 most profitable products for each store type by profit per hour per level (PPHPL).
+Yes. The Retail Helper (free) shows the profit of a sale per minute and per hour and compares it with the exchange. The Production Helper (Plus) shows cost per unit, exchange and contract profit, break-even prices and upgrade payback. The Store Planner (Pro) ranks what your own stores should sell by profit per hour per level (PPHPL).
 </details>
 
 <details>
 <summary><strong>How can I track Sim Companies market prices?</strong></summary>
 <br>
-SimCo Manager shows a "Cheap" or "Expensive" badge on every exchange listing, compared with the volume-weighted average price (VWAP) for that product and quality. Market Alerts watch a product and quality in the background and send a browser notification when the price drops below your target. Chat alerts notify you when someone posts a matching buy or sell message in chat.
+Badges on the exchange show which listings are cheaper or more expensive than the average price (VWAP) of the same quality. The chart button opens the price history from 5 minutes to 1 month per candle. A price alert plays a sound when a product's price drops to your target while the game is open.
 </details>
 
 <details>
 <summary><strong>Is SimCo Manager free?</strong></summary>
 <br>
-The basic tools are free. Some calculations need a <strong>Plus</strong> or <strong>Pro</strong> plan, which you can unlock on <a href="https://patreon.com/Furkan1">Patreon</a> or with the support text in your company profile: every 4 days the text is seen give you one free Pro day. It is a proprietary (closed-source) project; downloading and installing it costs nothing.
+Installing it and the basic tools are free. Some calculations need Plus or Pro, which you can get on <a href="https://patreon.com/Furkan1">Patreon</a> or earn for free: a 3-day trial, a support line in your company profile, or inviting friends.
 </details>
 
 <details>
-<summary><strong>Does it work on Firefox?</strong></summary>
+<summary><strong>Which browsers does it work on?</strong></summary>
 <br>
-Yes! Install it from <a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Add-ons</a> (desktop Firefox).
-</details>
-
-<details>
-<summary><strong>Does it work on Chrome, Edge, Brave, Opera, and Vivaldi?</strong></summary>
-<br>
-Yes! SimCo Manager supports all Chromium-based browsers. Install it from the <a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Store</a>.
+Chrome, Edge, Brave, Opera and Vivaldi (<a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Store</a>) and Firefox on a computer (<a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Add-ons</a>). On a phone, use <a href="https://api.simcomanager.dpdns.org/web/">SimCo Manager Web</a>.
 </details>
 
 <details>
 <summary><strong>Is it against Sim Companies rules?</strong></summary>
 <br>
-SimCo Manager only reads data: the game pages you open and the game's own API, using your existing login (your own company data plus public game data). It does not automate any gameplay actions. It is a passive analysis tool, similar to using a calculator or spreadsheet alongside the game. It does not click buttons, submit forms, or perform any automated actions on your behalf.
+SimCo Manager reads and calculates; it does not play. It never sends a contract, buys, sells or accepts anything. When you press one of its buttons it can open a game form and fill in the numbers, and you press the game's own button yourself.
 </details>
 
 <details>
 <summary><strong>Does it collect my data?</strong></summary>
 <br>
-Your settings and game data stay in your browser. A few panels are calculated on the SimCo Manager server, which gets only the numbers that calculation needs, with an anonymous install id. Error reports and anonymous usage statistics are off unless you turn them on, and feedback is sent only when you press Send. Your cookies and passwords are never sent anywhere. Details: <a href="https://api.simcomanager.dpdns.org/privacy">privacy policy</a>.
+Your settings stay in your browser. The server gets the game numbers a calculation needs, with an anonymous install id, and does not keep them, unless you link your phone: then your company values are saved so the site can show them. The Pro trial sends your company id and name. Error reports and usage statistics are off until you turn them on. Details: <a href="https://api.simcomanager.dpdns.org/privacy">privacy policy</a>.
 </details>
 
 <details>
-<summary><strong>What is VWAP and how does it help?</strong></summary>
+<summary><strong>What is VWAP?</strong></summary>
 <br>
-VWAP stands for Volume-Weighted Average Price. SimCo Manager compares every exchange listing against the VWAP for that product and quality level, showing "Expensive" or "Cheap" badges. This helps you instantly identify overpriced and underpriced listings without manual research.
+Volume-weighted average price: the average price of trades, where bigger trades count more. It is a fairer reference than the cheapest listing, which can be one small offer.
 </details>
 
 <details>
 <summary><strong>What is PPHPL?</strong></summary>
 <br>
-PPHPL stands for Profit Per Hour Per Level — it's the standard metric for comparing retail profitability across different products and building levels in Sim Companies. The Top Retail Calculator ranks products by PPHPL so you can find the most efficient items to sell.
-</details>
-
-<details>
-<summary><strong>How do I report a bug or request a feature?</strong></summary>
-<br>
-Use the feedback panel in the extension — replies show up in its inbox — or open an <a href="https://github.com/MuhammetFurkanYilmaz/simco-manager/issues">issue on GitHub</a> with a description of the problem and steps to reproduce it. Feature requests are also welcome!
+Profit per hour per level: a store's hourly profit from a product divided by the building's level. It lets you compare products across stores of different sizes.
 </details>
 
 <details>
 <summary><strong>Which Sim Companies realms are supported?</strong></summary>
 <br>
-Both <strong>Magnates (Realm 0)</strong> and <strong>Entrepreneurs (Realm 1)</strong> are fully supported. The extension auto-detects your current realm.
+Magnates and Entrepreneurs, with every tool. The Challenge realm works too, without the tools it has no use for, such as contracts, executives and government orders.
+</details>
+
+<details>
+<summary><strong>Is SimCo Manager made by Sim Companies?</strong></summary>
+<br>
+No. It is an independent tool and is not affiliated with Sim Companies.
 </details>
 
 ---
 
 ## © Copyright & License
 
-This software is developed by **Furkan** and all rights are reserved. This is a **closed-source (proprietary)** project. Modifying, redistributing, or using it for commercial purposes is **strictly prohibited**. See the [LICENSE](LICENSE) file for full details.
-
----
+Developed by **Furkan**. All rights reserved. This is a **closed-source (proprietary)** project: modifying, redistributing or using it commercially is prohibited. See the [LICENSE](LICENSE) file.
 
 ---
 
@@ -560,244 +505,236 @@ This software is developed by **Furkan** and all rights are reserved. This is a 
 
 # 🇹🇷 Türkçe
 
-# SimCo Manager — Sim Companies İçin En Kapsamlı Tarayıcı Eklentisi
+**SimCo Manager; Chrome, Edge, Brave, Opera, Vivaldi ve Firefox için bir Sim Companies eklentisidir. Kâr hesaplarını, fiyat grafiklerini, kontrat araçlarını ve uyarıları oyunun hemen yanına getirir.**
 
-> **SimCo Manager**, popüler online iş simülasyonu oyunu [Sim Companies](https://www.simcompanies.com/) için geliştirilmiş, **20'den fazla güçlü araç** içeren bir yardımcı eklentidir. Gerçek zamanlı kâr hesaplayıcıları, kapsamlı finansal kontrol paneli, VWAP piyasa analizi, akıllı kontrat sıralama, bina alarmları, sohbet istihbaratı, yönetici arama ve çok daha fazlası — tamamını oyun arayüzünden ayrılmadan, **12 dilde** kullanın; temel araçlar **ücretsiz**.
+Kendi şirketinin sayılarını okur, hesabı yapar ve sonucu bulunduğun sayfanın yanında gösterir. 20'den fazla araç, 12 dil; temel araçlar ücretsiz. Telefonda **[SimCo Manager Web](https://api.simcomanager.dpdns.org/web/)** kullanılır.
 
----
+## ⚡ Hangi soruyu yanıtlar?
 
-## ⚡ Neden SimCo Manager?
-
-Sim Companies oyuncularının çoğu işlerini yönetmek için **hesap tabloları ve manuel hesaplamalar** kullanır. SimCo Manager bu ihtiyacı tamamen ortadan kaldırır — **20'den fazla gerçek zamanlı analiz aracını** doğrudan oyun arayüzüne yerleştirerek size rekabet avantajı sağlar:
-
-- 📊 **Anlık finansal kontrol paneli** — 8 KPI kartı: Gelir, Brüt Kâr, Faaliyet Kârı, Net Kâr ve daha fazlası
-- 📈 **VWAP piyasa analizi** — Her listede "Ucuz" / "Pahalı" rozetleri ile anlık fiyat değerlendirmesi
-- 🏷️ **Akıllı kontrat sıralama** — Gelen kontratlara Altın / Gümüş / Bronz rozetler
-- 🏆 **En kârlı perakende ürünleri** — PPHPL bazında Top 10 ürün hesaplama
-- 🔔 **Piyasa fiyat alarmları** — Hedef fiyata ulaşıldığında bildirim
-- ⏰ **Bina alarmları** — Üretim bittiğinde tarayıcı bildirimi
-- 🏭 **Üretim analizi** — Üretmeden önce kâr marjları, başabaş fiyatları ve yükseltme projeksiyonları
-- 💬 **Sohbet istihbaratı** — Global sohbeti alım/satım fırsatları için tarayın ve anahtar kelime alarmları kurun
-- 🔍 **Yönetici avcısı (Headhunter)** — Tüm realm'deki yöneticileri isim, pozisyon ve yaşa göre arayın
-- 🏗️ **Realm istatistikleri** — Bina dağılımı ve ekonomi fazı göstergesi
-- 🌍 **12 dil desteği** — Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve daha fazlası
-- 🎨 **Koyu/Açık tema** — Oyunun temasına otomatik uyum
+| Soru | Araç |
+|---|---|
+| Mağazalarımda ne satayım, en çok kaça alabilirim? | Mağaza Planlayıcısı |
+| Bu üretim değer mi, bir sonraki seviye kendini öder mi? | Üretim Yardımcısı |
+| Girdileri üretmek mi ucuz, almak mı? | Üretim Zinciri |
+| Bu ilan ucuz mu, fiyat nereye gidiyor? | Ucuz / Masraflı rozetleri ve grafikler |
+| Bu kontratı kabul etmeye değer mi? | Gelen kontratlar |
+| Yöneticilerim maaşını çıkarıyor mu, şimdi kim eğitilsin? | Yönetici Yardımcısı |
+| Param nereye gidiyor? | Finansal Yardımcı |
 
 ---
 
 ## 🧩 Özellikler
 
-### 📋 Kenar Çubuğu (İkon Şeridi)
-Eklenti, oyunun yanına ince bir **ikon şeridi** ekler. Her ikon bir araç panelini oyunun yanında açar — aynı anda tek panel açık kalır, oyun görünür kalır. Bulunduğunuz sayfaya ait yardımcılar (ör. üretim binasında Üretim Yardımcısı) otomatik öne çıkar. **Alt+H** kısayoluyla şeridi gizleyip gösterebilirsiniz.
+**Ücretsiz**, **Plus** ve **Pro**, aracın hangi planı istediğini gösterir. Plus ve Pro [ücretsiz de kazanılabilir](#planlar).
+
+### 📋 İkon şeridi
+Oyunun sağında ince bir şerit durur. Her ikon oyunun yanında tek bir panel açar. Bulunduğun sayfaya uyan yardımcı işaretlenir, geniş pencerede kendiliğinden açılır. **Alt+H** şeridi gizler ve gösterir; panellerdeki **?** kısa kullanım adımlarını anlatır.
+
+### 🏭 Üretim Yardımcısı · Plus
+Üretim sayfasında miktarı yaz, sonucu başlatmadan gör: kârlı mı, saatlik kâr, borsa mı kontrat mı daha çok kazandırır, birim maliyet ve başabaş fiyatı. Yükseltmenin kendini ödeyip ödemediğini, yeni seviyenin getirdiği ek yönetim giderini de sayarak söyler. Fidanlıkta her kalitenin maliyetini, kârını ve büyüme süresini, planlayıcıda da alışveriş listesini gösterir.
 
 <p align="center">
-  <img src="assets/menu.png" alt="SimCo Manager ikon şeridi ve oyunun yanında açık bir araç paneli" width="260">
-</p>
-
-### 🏭 Üretim Yardımcısı (Production Helper)
-Üretim maliyetlerini, kâr marjlarını ve başabaş fiyatlarını analiz edin. Panel önce kısa bir özet gösterir (kârlı mı, saatlik kâr, yükseltmenin kendini kaç günde ödediği); ayrıntılar bir tık uzakta. **Bina yükseltme projeksiyonu** ile bir sonraki yükseltmenin kârlılığınızı nasıl etkileyeceğini görün.
-
-<p align="center">
-  <img src="assets/production-helper-summary.png" alt="Üretim Yardımcısı özeti: kârlı üretim, saatlik piyasa kârı ve yükseltmenin geri dönüş süresi" width="320">
+  <img src="assets/production-helper-summary.png" alt="Üretim Yardımcısı özeti: kârlı üretim, saatlik kâr ve yükseltmenin kendini ödemediği notu" width="320">
   &nbsp;&nbsp;
-  <img src="assets/production-helper-details.png" alt="Üretim Yardımcısı ayrıntıları: üretim maliyeti, piyasa ve kontrat kârı, başabaş fiyatları ve yükseltme projeksiyonu" width="320">
+  <img src="assets/production-helper-details.png" alt="Üretim Yardımcısı ayrıntıları: maliyet, borsa ve kontrat kârı, başabaş fiyatları, yükseltme hesabı" width="320">
 </p>
 
-### 🔗 Üretim Zinciri (Production Chain) <sup>🆕</sup>
-**Dikey entegrasyon** planlayın: bir ürün seçin, girdilerinden hangilerini kendiniz üretmenin satın almaktan ucuz olduğunu ve tüm zincirin kaç bina seviyesi gerektirdiğini görün. Kendi madenlerinizin verimini ve oyunun kalite kuralını kullanır; tüm zincirin ek admin yükü kazancı yemeden önce hangi binaya kaç seviye eklemeniz gerektiğini ve girdi binalarının kaç seviye alacağını (**en uygun seviye**) gösterir; öneri dünkü borsa hacminin %20'siyle sınırlıdır.
+### 🔗 Üretim Zinciri · Pro
+Bir ürün seç; hangi girdiyi üretmenin almaktan ucuz olduğunu, birim başına farkı ve zincirin kaç bina seviyesi istediğini gör. **Optimum seviye**, ek yönetim gideri kazancı yemeden kaç seviye eklenebileceğini söyler; öneri dünkü borsa hacminin %20'siyle sınırlıdır.
 
 <p align="center">
-  <img src="assets/production-chain.png" alt="Üretim Zinciri: seviye başına kâr, en uygun seviye ve her girdi için üret ya da satın al" width="320">
+  <img src="assets/production-chain.png" alt="Üretim Zinciri: tablet için her girdide üret ya da satın al" width="320">
 </p>
 
-### 🛒 Perakende Yardımcısı (Retail Helper)
-Gerçek zamanlı perakende kârlılık hesaplayıcısı. **Dakika/saat/gün başına kâr** ve canlı **Piyasa Nabzı** verileri. **Günlük Tedarik Hesaplayıcısı**, aynı türdeki kendi binalarınızdan otomatik doldurulan toplam seviyeyle günlük tedarik ihtiyacını gösterir.
+### 🏆 En İyi Ürünler · Pro
+Bir üretim binasının yapabildiği bütün ürünleri seviye başına saatlik borsa kârına göre sıralar, kontrat kârını yanında gösterir.
 
 <p align="center">
-  <img src="assets/retail-helper.png" alt="Perakende Yardımcısı: dakikada kâr, Piyasa Nabzı göstergesi, doygunluk verileri" width="320">
+  <img src="assets/top-products.png" alt="En İyi Ürünler: elektronik fabrikasının ürünleri seviye başına kâra göre sıralı" width="320">
 </p>
 
-### 🏆 En Kârlı Perakende Hesaplayıcı (Top Retail)
-Her mağaza türü için PPHPL bazında en kârlı 10 ürünü hesaplayın: Market, Benzin İstasyonu, Moda, Otomobil Galerisi, Elektronik, Hırdavat, Xmas market, Spring market, Halloween market ve Beach market.
-
-**Şirketinizden otomatik doldurma:** Ekonomi Fazı, Admin Overhead (COO etkisi dahil), Satış Bonusu (CMO etkisi dahil — Yöneticiler sayfasındaki "Team impact" bölümünden okunur) ve seçili bina türündeki toplam seviyeleriniz otomatik gelir. **"Auto-fill from my company"** butonuyla yenileyebilir, herhangi bir alana kendi değerinizi yazarak elle değiştirebilirsiniz.
+### 🛠️ Mağaza Planlayıcısı · Pro
+Mağazalarını kendisi okur, bir şey yazman gerekmez. Sahip olduğun her mağaza türü için en iyi 5 ürünü, her ürüne **en çok kaç para verebileceğini** ve seçtiğin gün sayısına göre alışveriş listesini gösterir. Gelen kontratlara, borsa ilanlarına ve sohbetteki satış mesajlarına En iyi / Kârlı / Zarar işareti koyar. İçindeki **Ne olur simülatörü** 10 mağaza türünün hepsinde kendi maliyet ve fiyatınla deneme yapar.
 
 <p align="center">
-  <img src="assets/top-retail-calculator.png" alt="En Kârlı Perakende Hesaplayıcı: mağaza türüne göre PPHPL sıralamasıyla en kârlı ürünler" width="320">
+  <img src="assets/store-planner.png" alt="Mağaza Planlayıcısı: satılacak en iyi ürünler, en yüksek alış fiyatı ve alışveriş listesi" width="340">
 </p>
 
-### 🎛️ Ürün Simülatörü (Products Simulator)
-Bir mağazanın satabileceği tüm ürünleri yan yana karşılaştırın. Bina türü, ekonomi fazı ve toplam seviyeyi seçin; her ürünün satırında **en iyi kalite ve günlük kâr** görünür. Ürünü açınca her kalite için Birim Maliyet, Satış Fiyatı, Birim/Saat, Birim/Gün, Brüt Gelir, Kâr/Gün ve PPHPL listelenir. Top Retail ile aynı otomatik doldurma ve elle değiştirme desteği vardır; maliyet ve fiyatları kalite bazında düzenleyip **Reset All** ile sıfırlayabilirsiniz.
+### 🛒 Perakende Yardımcısı · Ücretsiz
+Mağaza sayfasında fiyatı ve miktarı yaz; toplam kârı, dakikalık ve saatlik kârı, satışın ne kadar süreceğini ve borsada satmanın daha çok kazandırıp kazandırmadığını gör. **Günlük Arz Hesaplayıcı** aynı türdeki bütün mağazalarının günde kaç adet sattığını söyler. **Pazar Nabzı** (doygunluk ve ortalama perakende fiyatının eğilimi) Plus ile açılır.
 
 <p align="center">
-  <img src="assets/products-simulator.png" alt="Ürün Simülatörü: her ürün için en iyi kalite ve günlük kâr, açılmış kalite tablosu" width="320">
+  <img src="assets/retail-helper.png" alt="Perakende Yardımcısı: zarar ettiren fiyat uyarısı, borsa karşılaştırması ve günlük arz" width="320">
 </p>
 
-### 💰 Finansal Yardımcı (Financials Helper)
-Gelir tablosu, nakit akışı takibi, bilanço verileri, finansal oranlar ve akıllı uyarılar içeren **tam kapsamlı finansal kontrol paneli**.
+### 📈 Ucuz ve Masraflı rozetleri · Ücretsiz
+Borsa ilanlarını aynı kalitenin hacim ağırlıklı ortalama fiyatıyla (VWAP) karşılaştırır. Yeşil rozet ortalamadan ucuz, kırmızı pahalı demektir.
 
 <p align="center">
-  <img src="assets/financials-helper.png" alt="Finansal Yardımcı: Gelir, Brüt Kâr, Faaliyet Kârı, Net Kâr, Nakit Değişim, Nakit Bakiye ve uyarı sistemi" width="320">
+  <img src="assets/vwap-market-analysis.png" alt="Borsa ilanlarında Ucuz ve Masraflı rozetleri ve VWAP karşılaştırması" width="640">
 </p>
 
-### 📈 VWAP Piyasa Analizi
-Borsadaki her listede "Pahalı" veya "Ucuz" rozetleri görerek fiyatları anında değerlendirin. VWAP (Hacim Ağırlıklı Ortalama Fiyat) ile karşılaştırma.
+### 📉 Borsa grafikleri · Ücretsiz
+Emir defterinin yanındaki grafik düğmesi büyük bir fiyat grafiği açar: 5 dakikadan 1 aya kadar mum ya da çizgi, Q0–Q12 bütün kaliteler, hacim, ortalamalar, arka planda ekonomi dönemleri ve CSV indirme.
 
 <p align="center">
-  <img src="assets/vwap-market-analysis.png" alt="VWAP Piyasa Analizi: Pahalı ve Ucuz rozetleri ile detaylı popover" width="600">
+  <img src="assets/exchange-chart.png" alt="Fiyat grafiği: mumlar, hacim, ekonomi dönemleri ve her kalitenin son işlemi" width="720">
 </p>
 
-### 🔨 Bina Müzayedesi Değerleyici <sup>🆕</sup>
-Teklif vermeden önce binanın değerini bilin. Müzayede listesindeki her kartta binayı kendiniz kurmanın maliyeti ve satın alarak kazandığınız süre görünür. Müzayede sayfasında teklifiniz hurda değeri ve kurma maliyetiyle karşılaştırılır; mağazalar için teklifinizin kaç günde geri döneceği Ürün Simülatörü ayarlarınızla hesaplanır.
+### 🤝 Kontratlar
+**Gelen kontratlar:** Teklifin ortalamadan ya da en düşük borsa fiyatından ne kadar ucuz ya da pahalı olduğu ücretsiz görünür. Plus ile mağazanda birim, toplam ve saatlik kazancı çıkar; en iyisi **En iyi**, diğerleri **#2**, **#3** diye işaretlenir.
 
 <p align="center">
-  <img src="assets/auction-list.png" alt="Müzayede listesi: her binada kurma maliyeti ve süre rozeti" width="600">
+  <img src="assets/incoming-contracts.png" alt="Gelen kontrat: piyasa farkı, mağaza kârı ve Mağaza Planlayıcısının En iyi işareti (Pro)" width="760">
+</p>
+
+**Giden kontratlar · Ücretsiz:** Oyunun kontrat formu açıkken piyasa fiyatını %0–5 indirimle ya da o kalitedeki son kontrat fiyatını doldurur; gelir, maliyet, kâr ve marjı gösterir.
+
+<p align="center">
+  <img src="assets/outgoing-contracts.png" alt="Giden kontrat: gelir, maliyet, nakliye, kâr ve marj" width="360">
+</p>
+
+**Sözleşme Müşterileri ve Tedarikçiler · Ücretsiz:** Düzenli alıcıların ve satıcıların tek listede. `4x250` gibi bölünmüş miktarların kaçının gittiğini gösterir, stok yetmeyince miktar kızarır. **Kontrat** düğmesi oyunun formunu doldurur, gönderen sensin. Tedarikçiler sekmesi kimin ne getirdiğini, bugün ne geldiğini ve kimin geciktiğini gösterir.
+
+<p align="center">
+  <img src="assets/contract-customers.png" alt="Sözleşme Müşterileri listesi" width="720">
+</p>
+
+<p align="center">
+  <img src="assets/contract-suppliers.png" alt="Tedarikçiler sekmesi: olağan teslimat, bugün gelen ve bekleyen teklifler" width="720">
+</p>
+
+**Satış Ofisi Planlayıcı · Ücretsiz:** Açık siparişlerinin ne istediğini, her kalitede birim başına en çok kaç para verebileceğini ve hazır alım mesajını gösterir.
+
+### 🏛️ Devlet Siparişleri · Plus
+Teklif toplayan ve teslimi süren bütün siparişler: istenen mallar, kalan süre, borsadaki değeri ve şimdiye kadar verilen en düşük, ortanca ve en yüksek çarpan.
+
+<p align="center">
+  <img src="assets/government-orders.png" alt="Devlet Siparişleri: istenen mallar, borsa değeri ve verilen çarpanlar" width="320">
+</p>
+
+### 🔨 Açık Artırma Değerleyici · Pro
+Listede her binayı kendin kurmanın maliyeti ve kazandığın süre görünür. Açık artırma sayfasında teklifin hurda değeri ve kurma maliyetiyle karşılaştırılır; mağazalarda kaç günde geri döneceği de hesaplanır.
+
+<p align="center">
+  <img src="assets/auction-list.png" alt="Açık artırma listesi: her binada kurma maliyeti ve kazanılan süre" width="540">
   &nbsp;&nbsp;
-  <img src="assets/auction-valuator.png" alt="Müzayede değerleyici: teklif, hurda değeri, kurma maliyeti ve perakende geri dönüş süresi" width="420">
+  <img src="assets/auction-valuator.png" alt="Açık Artırma Değerleyici: teklifin değerlendirmesi ve geri dönüş süresi" width="300">
 </p>
 
-### 🏛️ Hükümet Siparişleri (Government Orders) <sup>🆕</sup>
-Haftanın hükümet siparişleri tek panelde: her siparişin istediği mallar, teslim tarihi ve malların borsadaki değeri ile hükümetin taban değeri.
+### 💰 Finansal Yardımcı · Ücretsiz
+Önce tek satır: kârda mısın, önceki döneme göre ne değişti. Ayrıntılarda gelir, brüt, faaliyet ve net kâr, nakit, alacak ve stok; geniş görünümde gelir tablosu, nakit hareketi, bilanço, oranlar ve işlemler. Oyunun CSV dosyalarını da içe aktarabilir.
 
 <p align="center">
-  <img src="assets/government-orders.png" alt="Hükümet Siparişleri: gereken mallar, teslim tarihi ve borsa değeri" width="320">
+  <img src="assets/financials-helper.png" alt="Finansal Yardımcı: net kâr, gelir, nakit değişimi ve sekiz temel sayı" width="320">
 </p>
 
-### 🔔 Piyasa Alarmları (Market Alerts)
-Herhangi bir ürün ve kalite seviyesi için fiyat alarmları kurun. Eklenti arka planda fiyatları izler ve hedef fiyatınızın altına düştüğünde sizi bilgilendirir.
+### 👔 Yönetici Yardımcısı · Ücretsiz
+**Sıradaki adım** en çok üç öneri verir: kim, hangi beceride eğitilsin, kim yer değiştirsin, ne zaman aday aransın. Ekibin günde ne kadar yönetim gideri kazandırdığını ve her yöneticinin maaşından sonra ne bıraktığını gösterir. Yedekler için eğit ya da çıkar önerisi, organik gelişim sayacı ve rakip tekliflerine karar yardımı da var.
 
 <p align="center">
-  <img src="assets/market-alerts.png" alt="Piyasa Alarmları: hedef fiyat ve mevcut piyasa fiyatı izleme" width="320">
-</p>
-
-### ⏰ Bina Alarmları
-Üretim döngünüzü kaçırmayın. Haritada binaların yanına 🔔 butonu eklenir, tıklayınca üretim bittiğinde tarayıcı bildirimi alırsınız.
-
-<p align="center">
-  <img src="assets/building-alarms-map.png" alt="Bina Alarmları: harita üzerinde alarm butonu" width="320">
+  <img src="assets/executive-helper.png" alt="Yönetici Yardımcısı: sıradaki adımlar ve her yöneticinin net katkısı" width="320">
   &nbsp;&nbsp;
-  <img src="assets/building-alarms-sidebar.png" alt="Bina Alarmları: aktif alarmlar listesi" width="220">
+  <img src="assets/executive-helper-growth.png" alt="Gelişim sekmesi: yedekler için öneriler ve organik gelişim sayacı" width="320">
 </p>
 
-### 💬 Sohbet Filtresi (Chat Filter)
-Global sohbet odalarını **alım** veya **satım** mesajlarına göre arayın. Anahtar kelime alarmları kurun ve fırsatları kaçırmayın. 500 mesaj veya 8 saatlik geçmişi tarar.
+### 🔍 Küresel Yönetici Arama · Ücretsiz
+Yöneticiler sayfasındaki düğme bütün realm'de isme ve göreve göre arar, çalıştığı şirketi gösterir.
 
 <p align="center">
-  <img src="assets/chat-filter-search-buying.png" alt="Sohbet Filtresi: alım mesajları araması" width="320">
+  <img src="assets/global-executive-search.png" alt="Küresel Yönetici Arama: isim, yaş, görev ve şirket" width="640">
+</p>
+
+### 🔔 Uyarılar · Ücretsiz
+**Pazar uyarıları:** Ürünün fiyatı hedefine düşünce oyunda ses ve bildirim çıkar (en çok 2 uyarı, oyun açıkken 2 dakikada bir bakılır). **Bina alarmları:** Haritada sürenin yanındaki zile bas, bina bitince tarayıcı bildirimi gelsin.
+
+<p align="center">
+  <img src="assets/market-alerts.png" alt="Pazar uyarısı: hedef ve güncel fiyat" width="300">
   &nbsp;&nbsp;
-  <img src="assets/chat-filter-alerts.png" alt="Sohbet Filtresi: anahtar kelime alarmı" width="320">
-</p>
-
-### 👔 Yönetici Yardımcısı (Executive Helper)
-Organik büyüme zamanlayıcınızı ve müdür atama uygunluğunu takip edin. Beceri analizi ve HR değerlendirmesi dahil.
-
-<p align="center">
-  <img src="assets/executive-helper.png" alt="Yönetici Yardımcısı: Organik Büyüme geri sayım zamanlayıcısı" width="320">
-</p>
-
-### 🔍 Yönetici Avcısı (Headhunter)
-Tüm realm'deki yöneticileri isim, pozisyon ve yaşa göre arayın. Doğrudan oyun içinden global yönetici araması.
-
-<p align="center">
-  <img src="assets/headhunter.png" alt="Yönetici Avcısı: global yönetici arama paneli" width="600">
-</p>
-
-### 🤝 Akıllı Kontrat Yönetimi
-Gelen kontratlar otomatik olarak kârlılık bazında **Altın, Gümüş, Bronz** rozetleriyle sıralanır. Fiyat rozeti kontratı VWAP'a ya da en düşük piyasa fiyatına göre karşılaştırır; rozete tıklayarak ikisi arasında geçebilirsiniz. Giden kontratlar için doğrudan sözleşme ekranına entegre kâr hesaplayıcı; aynı kalitede gönderdiğiniz son kontrat fiyatı da orada görünür.
-
-<p align="center">
-  <img src="assets/incoming-contracts.png" alt="Gelen kontratlar: altın, gümüş ve bronz rozetlerle sıralama, ROI yüzdesi">
-</p>
-
-<p align="center">
-  <img src="assets/outgoing-contracts.png" alt="Giden kontrat: kâr hesaplayıcı ve aynı kalitedeki son kontrat fiyatı">
-</p>
-
-### 📦 Mesaj Oluşturucular
-Depodan satış mesajı, alım mesajı ve bina yükseltme kaynak listesi oluşturun — tek tıkla sohbete yapıştırmaya hazır. Yükseltme penceresinde bir **hedef seviye** seçerek birkaç yükseltmeyi birden planlayabilirsiniz; malzemeler ve toplam bekleme süresi toplanır.
-
-<p align="center">
-  <img src="assets/warehouse-and-sales-message-builder.png" alt="Depo ve Satış Mesaj Oluşturucu">
-</p>
-
-<p align="center">
-  <img src="assets/building-upgrade-message-builder.png" alt="Bina yükseltme: gereken malzemeler, borsa maliyeti, hedef seviye ve alım mesajı" width="420">
-</p>
-
-### ⏱️ Seviye Atlama Hesaplayıcısı
-**XP/saat** hızınızı, kalan XP'nizi ve tahmini seviye atlama süresini oyunun üst çubuğunda görün.
-
-<p align="center">
-  <img src="assets/time-to-level-up-calculator.png" alt="Seviye atlama hesaplayıcısı">
-</p>
-
-### 🏗️ Realm İstatistikleri
-Harita sayfasında bina dağılım istatistikleri ve ekonomi fazı göstergesi.
-
-<p align="center">
-  <img src="assets/realm-stats.png" alt="Realm istatistikleri: bina dağılım grafikleri ve ekonomi fazı" width="500">
-</p>
-
-### 🎨 Koyu / Açık Tema Desteği
-Oyunun temasına otomatik uyum — her iki modda da mükemmel görünüm.
-
-<p align="center">
-  <img src="assets/dark-mode.png" alt="SimCo Manager koyu tema" width="420">
+  <img src="assets/building-alarms-map.png" alt="Haritada binanın süresinin yanındaki zil" width="240">
   &nbsp;&nbsp;
-  <img src="assets/light-mode.png" alt="SimCo Manager açık tema" width="420">
+  <img src="assets/building-alarms.png" alt="Bina alarmları listesi" width="300">
 </p>
 
-### 👑 Destekçi Teması (Supporter Theme — ücretsiz)
-Eklentiyi beğendiyseniz SimCo Manager hakkındaki kısa bir metni **Şirket Açıklamanıza** yapıştırın, açıklamanın altındaki **"Verify & Unlock Supporter Theme"** butonuna basın ve özel Destekçi Temasını ücretsiz açın. Metin açıklamada kaldığı sürece tema aktif kalır. Destek metni ayrıca **ücretsiz Pro günleri** kazandırır: metin profilinizde 4 gün görüldükçe bir ücretsiz Pro günü alırsınız. Bu günleri saymak için SimCo Manager sunucusu şirketinizin herkese açık profilini (her oyuncunun açabildiği sayfa) günde yaklaşık bir kez okur. Patreon desteği isteğe bağlıdır.
+### 💬 Sohbet Filtresi · Ücretsiz
+Bir ürün için alım ya da satım mesajlarını 8 saate kadar geriye arar. Anahtar kelime uyarıları (en çok 2) oyun açıkken eşleşen mesajı bildirir.
 
-### 🔄 Güncelleme Bildirimleri
-- **Otomatik güncelleme** — Chrome Web Mağazası ve Firefox Eklentileri SimCo Manager'ı sizin için güncel tutar.
-- **Yenilikler (What's New) kartı** — Güncellemeden sonra **Yeni**, **İyileştirildi** ve **Düzeltildi** başlıklarıyla nelerin değiştiğini, tam sürüm notlarına bağlantıyla gösterir.
+<p align="center">
+  <img src="assets/chat-filter-search.png" alt="Sohbet araması: inşaat birimi satış mesajları" width="320">
+</p>
+
+### 📦 Mesaj oluşturucular · Ücretsiz
+Depodan satış mesajı, üretim sayfasından alım mesajı, yükseltme penceresinden eksik malzeme mesajı: hepsi kopyalanmaya hazır. Plus ile 20 seviyeye kadar yükseltme planlanır.
+
+<p align="center">
+  <img src="assets/sales-message-builder.png" alt="Satış Mesajı Oluşturucu" width="460">
+  &nbsp;&nbsp;
+  <img src="assets/building-upgrade.png" alt="Yükseltme penceresi: hedef seviye, malzeme maliyeti ve alım mesajı" width="320">
+</p>
+
+### ⏱️ XP Tahmini ve 🏗️ Bölge İstatistikleri · Ücretsiz
+Üst çubukta saatlik XP ve seviye atlamaya kalan süre. Harita sayfasında realm'deki bina sayıları, ekonomi dönemi ve olası sonraki değişim.
+
+<p align="center">
+  <img src="assets/time-to-level-up.png" alt="Seviye atlama süresi ve saatlik XP" width="260">
+  &nbsp;&nbsp;
+  <img src="assets/realm-stats.png" alt="Bölge İstatistikleri: bina sayıları ve ekonomi dönemi" width="320">
+</p>
 
 ---
 
-## 📥 Sim Companies Eklentisini Kurun (Chrome ve Firefox)
+## 📱 Telefonda: SimCo Manager Web
 
-> 📦 SimCo Manager resmi mağazalarda. Oradan kurun, kendiliğinden güncellenir.
+Eklenti bilgisayar için, oyunun Play Store uygulamasında çalışmaz; araçların çoğu bu yüzden web'de de var: **[api.simcomanager.dpdns.org/web](https://api.simcomanager.dpdns.org/web/)**. Kurulum yok. Şirket değerlerini bir kez yaz ya da eklentiyi bağla: **Bana Geri Bildirim Gönder → Ayarlar → Telefonumu bağla**, sonra kodu telefona gir. Uyarılar, bina alarmları ve sohbet araması yalnız eklentide.
+
+<p align="center">
+  <img src="assets/web-phone.png" alt="Telefonda SimCo Manager Web: borsa fiyatları, ürün grafiği ve realm istatistikleri" width="780">
+</p>
+
+---
+
+<a id="planlar"></a>
+
+## 🎁 Planlar ve ücretsiz Pro
+
+| Plan | Açtıkları |
+|---|---|
+| **Ücretsiz** | Perakende Yardımcısı, fiyat rozetleri ve grafikler, müşteriler ve tedarikçiler, Satış Ofisi Planlayıcı, finans, yöneticiler, uyarılar, sohbet araması, mesaj oluşturucular, istatistikler |
+| **Plus** | Üretim Yardımcısı, fidanlık planlayıcısı, Pazar Nabzı, gelen kontratlarda mağaza kârı, Devlet Siparişleri, yükseltme planı |
+| **Pro** | Plus'taki her şey ve Mağaza Planlayıcısı, Üretim Zinciri, En İyi Ürünler, Açık Artırma Değerleyici |
+
+Para ödemeden Pro (şeritteki **Ücretsiz Pro** düğmesi):
+
+* **Deneme:** Eklentiyi ilk kurduğunda şirketine bir kez 3 gün, arkadaş davetiyle geldiysen 7 gün.
+* **Destek satırı:** Şirket açıklamana kısa bir satır ekle. İlk seferde hemen bir Pro günü, sonra satır durdukça 4 günde bir gün, ayda en çok 7 gün. **Destekçi Teması** da açılır. Günleri saymak için sunucu şirketinin herkese açık profilini günde yaklaşık bir kez okur.
+* **Davet:** Satırındaki bağlantı sana özeldir. Onunla kurup oynamaya devam eden her oyuncu sana **3 Pro günü** kazandırır, sınır yok.
+
+Plus ve Pro [Patreon](https://patreon.com/Furkan1)'da da var.
+
+---
+
+## 📥 Sim Companies Eklentisini Kur
 
 | Tarayıcı | Kurulum |
 | :--- | :--- |
 | Chrome, Edge, Brave, Opera, Vivaldi | **[Chrome Web Mağazası](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn)** |
-| Firefox (masaüstü) | **[Firefox Eklentileri](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/)** |
+| Firefox (bilgisayar) | **[Firefox Eklentileri](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/)** |
+| Telefon | **[SimCo Manager Web](https://api.simcomanager.dpdns.org/web/)** |
 
-Tüm tarayıcılar için tek bağlantı: **[api.simcomanager.dpdns.org/get](https://api.simcomanager.dpdns.org/get)** sizi doğru mağazaya götürür.
+Paylaşmak için tek bağlantı: **[api.simcomanager.dpdns.org/get](https://api.simcomanager.dpdns.org/get)**. Kurduktan sonra [simcompanies.com](https://www.simcompanies.com/)'u aç: ikon şeridi sağda. Güncellemeler mağazadan kendiliğinden gelir.
 
-Kurduktan sonra [simcompanies.com](https://www.simcompanies.com/) adresine gidin: kenarda SimCo Manager ikon şeridini göreceksiniz!
-
-### GitHub sürümünden mi geçiyorsunuz?
-
-GitHub'dan indirme v1.1.34 ile sona erdi. Geçmek için:
-
-1. **Eski sürümü kaldırın**, yoksa iki kopya birlikte çalışır: `chrome://extensions` (Firefox'ta `about:debugging`) → SimCo Manager → **Kaldır**.
-2. Yukarıdaki bağlantıdan **mağaza sürümünü kurun**.
-3. **Yeniden ayarlayın:** mağaza sürümü yeni bir kurulum olduğu için ayarlar, alarmlar ve kayıtlı veriler taşınmaz. Patreon destekçileri **Link my Patreon**'a bir kez daha basar; destek metninin yalnız şirket profilinizde yeniden doğrulanması yeterli.
+**Hâlâ eski GitHub sürümünde misin?** Önce onu kaldır (`chrome://extensions` → SimCo Manager → **Kaldır**), sonra mağazadan kur. Ayarlar, uyarılar ve alarmlar taşınmaz. Patreon destekçileri **Patreon'umu bağla** düğmesine yeniden basar; destek satırının yenisi **Ücretsiz Pro** penceresinden kopyalanır.
 
 ---
 
-## 🔒 İzinler ve Güvenlik Açıklaması
+## 🔒 İzinler ve gizlilik
 
-SimCo Manager, en gelişmiş analiz deneyimini sunmak için belirli tarayıcı izinlerini ve endüstri standardı güvenlik uygulamalarını kullanır. Şeffaflığa önem veriyoruz:
-
-- **`storage`**: Ayarlarınız (Koyu/Açık tema, piyasa alarm sınırları, düzenler), alarmlarınız ve önbellekler cihazınızda, tarayıcının eklenti deposunda saklanır.
-- **`alarms` / `notifications`**: Bina Alarmları, bir inşaat ya da üretim bittiğinde size hatırlatır.
-- **Ana bilgisayar izinleri**: yalnız `simcompanies.com` (oyun), `api.simcotools.com` (topluluk piyasa verisi) ve `api.simcomanager.dpdns.org` (hesaplar, premium ve geri bildirim için eklentinin kendi sunucusu).
-- **Etki Alanına Özgü İçerik Komut Dosyaları (`simcompanies.com`)**: Eklenti, UI katman betiklerini SADECE `simcompanies.com` (ana oyun) içine yerleştirir. **Başka hiçbir web sitesine kod enjekte edilmez veya izlenmez.**
-- **Sunucuda yapılan hesaplar**: ücretli panellerin formülleri SimCo Manager sunucusunda çalışır; eklenti hesabın gerektirdiği oyun sayılarını gönderir ve sayı geri alır (uzaktan kod yok). Tam olarak neyin gönderildiği gizlilik politikasında yazar.
-- **Okur, oynamaz** — eklenti açtığınız oyun sayfalarını ve oyunun kendi API'sini (`simcompanies.com`) tarayıcıdaki mevcut oturumunuzla okur (kendi şirket verileriniz ve herkese açık oyun verileri). Oyun içi hiçbir işlemi otomatik **yapmaz**.
-- **İsteğe bağlı raporlar** — hata raporları ve anonim kullanım istatistiği siz açana kadar kapalıdır; geri bildirim yalnız Gönder'e bastığınızda gider. Çerezleriniz ve şifreleriniz hiçbir yere gönderilmez. Tüm ayrıntılar: **[gizlilik politikası](https://api.simcomanager.dpdns.org/privacy)**.
-
----
-
-## 💬 Topluluk ve Destek
-
-- 🗨️ **Reddit** — [r/SimCompanies'da tartışmaya katılın](https://www.reddit.com/r/SimCompanies/comments/1y0ul3m/simco_manager_is_now_on_the_chrome_web_store_and/)
-- 🐛 **Hata Bildirimi** — eklentideki geri bildirim panelini kullanın (ya da [GitHub'da issue açın](https://github.com/MuhammetFurkanYilmaz/simco-manager/issues))
-- ❤️ **Geliştirmeyi Destekle** — [Patreon'da destek ol](https://patreon.com/Furkan1)
+- **Okur, oynayan sensin.** Açtığın oyun sayfalarını ve oyunun kendi verisini mevcut oturumunla okur. Düğmesine bastığında bir formu açıp doldurabilir; hiçbir şeyi göndermez, almaz, satmaz, kabul etmez.
+- **Siteler:** Yalnız `simcompanies.com`'da çalışır. Kendi sunucusuyla (`api.simcomanager.dpdns.org`) ve piyasa fiyatları, bölge istatistikleri, ekonomi dönemleri ve yönetici araması için `api.simcotools.com` ile konuşur.
+- **Hesaplar:** Bazı paneller sunucuda hesaplanır. Sunucu gereken oyun sayılarını anonim bir kurulum kimliğiyle alır ve saklamaz. Telefonunu bağlarsan şirket değerlerin sitede görünsün diye sunucuda saklanır; silebilirsin.
+- **Pro denemesi** şirketinin kimliğini ve adını gönderir, çünkü her şirkete bir kez verilir.
+- **Hata raporları ve kullanım istatistiği** sen açana kadar kapalıdır. İstatistik satış, kontrat ve restoran gibi oyun verilerini de taşır; şirket, bina ya da oyuncu kimliği içermez.
+- Oyun çerezlerin ve şifrelerin hiçbir yere gönderilmez. Ayrıntılar: **[gizlilik politikası](https://api.simcomanager.dpdns.org/privacy)**.
 
 ---
 
@@ -806,47 +743,41 @@ SimCo Manager, en gelişmiş analiz deneyimini sunmak için belirli tarayıcı i
 <details>
 <summary><strong>SimCo Manager ücretsiz mi?</strong></summary>
 <br>
-Temel araçlar ücretsizdir. Bazı hesaplar <strong>Plus</strong> ya da <strong>Pro</strong> plan ister; bunları <a href="https://patreon.com/Furkan1">Patreon</a> üzerinden ya da şirket profilinizdeki destek metniyle açabilirsiniz: metin 4 gün görüldükçe bir ücretsiz Pro günü kazanırsınız. Kapalı kaynak bir projedir; indirip kurmak ücretsizdir.
-</details>
-
-<details>
-<summary><strong>Verilerimi topluyor mu?</strong></summary>
-<br>
-Ayarlarınız ve oyun verileriniz tarayıcınızda kalır. Birkaç panel SimCo Manager sunucusunda hesaplanır; sunucu yalnız o hesabın gerektirdiği sayıları anonim bir kurulum kimliğiyle alır ve saklamaz. Hata raporları ve anonim kullanım istatistiği siz açmadıkça kapalıdır, geri bildirim yalnız Gönder'e bastığınızda gider. Çerezleriniz ve şifreleriniz hiçbir yere gönderilmez. Ayrıntılar: <a href="https://api.simcomanager.dpdns.org/privacy">gizlilik politikası</a>.
+Kurmak ve temel araçlar ücretsiz. Bazı hesaplar Plus ya da Pro ister; <a href="https://patreon.com/Furkan1">Patreon</a>'dan alınabilir ya da denemeyle, destek satırıyla ve arkadaş davetiyle ücretsiz kazanılabilir.
 </details>
 
 <details>
 <summary><strong>Sim Companies için en iyi eklenti hangisi?</strong></summary>
 <br>
-SimCo Manager; üretim, perakende, finans, piyasa fiyatları, kontratlar, sohbet, yöneticiler ve binalar için 20'den fazla aracı tek pakette sunan bir Sim Companies eklentisidir. Chrome, Edge, Brave, Opera, Vivaldi ve Firefox'ta çalışır, 12 dili destekler ve temel araçları ücretsizdir. <a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Mağazası</a> ya da <a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Eklentileri</a>'nden kurabilirsiniz.
+SimCo Manager; üretim, perakende, finans, piyasa fiyatları, kontratlar, sohbet, yöneticiler ve binalar için 20'den fazla aracı tek eklentide toplar. <a href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">Chrome Web Mağazası</a> ya da <a href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">Firefox Eklentileri</a>'nden kurulur.
 </details>
 
 <details>
 <summary><strong>Sim Companies için kâr hesaplayıcı var mı?</strong></summary>
 <br>
-Evet. SimCo Manager her üretim binasına bir üretim kâr hesaplayıcısı (birim maliyet, piyasa ve kontrat kârı, başabaş fiyatları, yükseltmenin geri dönüşü), her mağazaya da dakika, saat ve gün başına kârı gösteren bir perakende kâr hesaplayıcısı ekler. En Kârlı Perakende Hesaplayıcı, her mağaza türü için en kârlı 10 ürünü PPHPL'ye (seviye başına saatlik kâr) göre sıralar.
+Evet. Perakende Yardımcısı (ücretsiz) bir satışın dakikalık ve saatlik kârını gösterir, borsayla karşılaştırır. Üretim Yardımcısı (Plus) birim maliyeti, borsa ve kontrat kârını, başabaş fiyatını ve yükseltmenin geri dönüşünü hesaplar. Mağaza Planlayıcısı (Pro) mağazalarında ne satman gerektiğini sıralar.
 </details>
 
 <details>
 <summary><strong>Sim Companies piyasa fiyatlarını nasıl takip ederim?</strong></summary>
 <br>
-SimCo Manager borsadaki her ilanda, o ürün ve kalitenin hacim ağırlıklı ortalama fiyatına (VWAP) göre "Ucuz" ya da "Pahalı" rozeti gösterir. Piyasa Alarmları bir ürünü ve kaliteyi arka planda izler, fiyat hedefinizin altına düşünce tarayıcı bildirimi gönderir. Sohbet alarmları da biri eşleşen bir alım ya da satım mesajı yazdığında haber verir.
+Borsadaki rozetler ilanın ortalamadan ucuz mu pahalı mı olduğunu gösterir, grafik düğmesi fiyat geçmişini açar. Pazar uyarısı, oyun açıkken ürünün fiyatı hedefine düşünce ses çalar.
 </details>
 
 <details>
 <summary><strong>Sim Companies kurallarına aykırı mı?</strong></summary>
 <br>
-SimCo Manager yalnız veri okur: açtığınız oyun sayfalarını ve oyunun kendi API'sini mevcut oturumunuzla (kendi şirket verileriniz ve herkese açık oyun verileri). Buton tıklamaz, form göndermez, sizin yerinize hiçbir işlem yapmaz; oyunun yanında hesap makinesi ya da tablo kullanmak gibidir.
+SimCo Manager okur ve hesaplar, oynamaz. Hiçbir kontratı göndermez, hiçbir şey almaz, satmaz ya da kabul etmez. Düğmesine bastığında bir oyun formunu doldurabilir; oyunun kendi düğmesine sen basarsın.
 </details>
 
 <details>
 <summary><strong>Hatayı nasıl bildiririm ya da özellik isterim?</strong></summary>
 <br>
-Eklentideki geri bildirim panelini kullanın — yanıtlar panelin gelen kutusunda görünür — ya da <a href="https://github.com/MuhammetFurkanYilmaz/simco-manager/issues">GitHub'da issue açın</a>.
+Eklentideki <strong>Bana Geri Bildirim Gönder</strong> panelinden; yanıt panelin <strong>Gelenler</strong> sekmesine düşer. Ya da <a href="https://github.com/MuhammetFurkanYilmaz/simco-manager/issues">GitHub'da issue aç</a>.
 </details>
 
 ---
 
 ## © Telif Hakkı ve Lisans
 
-Bu yazılım **Furkan** tarafından geliştirilmiştir ve tüm hakları saklıdır. Bu proje **kapalı kaynak (proprietary)** bir yazılımdır. Değiştirilmesi, yeniden dağıtılması ve ticari amaçlarla kullanılması **kesinlikle yasaktır**. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
+**Furkan** tarafından geliştirilmiştir, tüm hakları saklıdır. **Kapalı kaynak** bir projedir; değiştirilmesi, yeniden dağıtılması ve ticari kullanımı yasaktır. Ayrıntılar: [LICENSE](LICENSE).

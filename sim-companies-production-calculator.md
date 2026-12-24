@@ -1,7 +1,7 @@
 ---
 title: Sim Companies Production Calculator
 description: >-
-  Free Sim Companies production calculator: cost per unit, profit per hour, break-even prices,
+  Sim Companies production calculator: cost per unit, profit per hour, break-even prices,
   contract or market selling, upgrade payback and make-or-buy for a whole production chain.
 permalink: /sim-companies-production-calculator/
 image: /assets/production-helper-summary.png
@@ -18,11 +18,14 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 - **Cost per unit** and the full production cost breakdown
 - **Profit per hour** when you sell on the exchange (transport and the 4% fee) or by contract (half the transport, no fee)
 - **Break-even prices** for both ways of selling
-- **Building upgrade payback:** what one more level earns and how many days it takes to pay back
+- **Building upgrade payback:** what one more level earns, what it adds to your administration overhead, and how long it takes to pay back
 - **Production chain:** make or buy for every input, the saving per unit, and the optimum number of levels before the extra administration overhead eats the gain
-- **Most profitable production:** the products that earn the most per building level
+- **Most profitable production:** every product of a building, ranked by profit per level per hour
+- **Forest nursery:** cost, profit and growing time of a tree at every quality
 
-![Sim Companies production calculator summary with profit per hour and upgrade payback]({{ '/assets/production-helper-summary.png' | relative_url }})
+![Sim Companies production calculator for crude oil with profit per hour and whether an upgrade pays off]({{ '/assets/production-helper-summary.png' | relative_url }})
+
+![Sim Companies production cost, exchange and contract profit, break-even prices and upgrade projection]({{ '/assets/production-helper-details.png' | relative_url }})
 
 ![Sim Companies production chain planner with make or buy for every input]({{ '/assets/production-chain.png' | relative_url }})
 
@@ -31,12 +34,12 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 - **On a computer:** install the extension for [Chrome, Edge, Brave or Opera](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/). The production panel opens on the building's page in the game.
 - **On a phone:** open [SimCo Manager Web](https://api.simcomanager.dpdns.org/web/): [most profitable production](https://api.simcomanager.dpdns.org/web/#/production/top), [production chain](https://api.simcomanager.dpdns.org/web/#/production/chain), [tree nursery](https://api.simcomanager.dpdns.org/web/#/production/grow), [construction](https://api.simcomanager.dpdns.org/web/#/production/construction).
 
-Core tools are free; some calculations need a Plus or Pro plan.
+The production calculator, nursery and construction need Plus; the production chain and the most profitable production need Pro. [Pro can be earned for free]({{ '/#plans' | relative_url }}).
 
 ## FAQ
 
 **How is production profit calculated in Sim Companies?**
-Revenue at the exchange or contract price, minus the cost of inputs, wages with your administration overhead, and transport. The calculator uses your production bonus, building levels and the quality you produce.
+Revenue at the exchange or contract price, minus the cost of inputs, wages with your administration overhead, transport and, on the exchange, the 4% fee. The calculator uses your production bonus, building levels and the quality you produce.
 
 **Should I sell by contract or on the exchange?**
 A contract saves the 4% exchange fee and half of the transport, but is usually priced below the market. The calculator shows both profits side by side.

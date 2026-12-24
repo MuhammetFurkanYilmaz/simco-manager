@@ -1,10 +1,10 @@
 ---
 title: Sim Companies Retail Calculator
 description: >-
-  Free Sim Companies retail calculator: profit per hour and per day for every store product and
-  quality, the most profitable products by PPHPL, and how much stock your stores need each day.
+  Sim Companies retail calculator: profit per hour of a sale (free in the extension), the most
+  profitable products by PPHPL, and how much stock your stores need each day.
 permalink: /sim-companies-retail-calculator/
-image: /assets/top-retail-calculator.png
+image: /assets/overview.png
 ---
 
 # Sim Companies Retail Calculator
@@ -15,25 +15,26 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 
 ## What it calculates
 
-- **Profit per minute, hour and day** for a product and quality in your store
+- **Profit of a sale:** in the extension, in total, per minute and per hour for the price and quantity you type; on the website, the best price for your unit cost and quantity, with the total and hourly profit
 - **Retail or exchange:** whether selling in your store or on the market earns more
-- **Most profitable products** for each store type, ranked by **PPHPL** (profit per hour per level), with a quality sweep
-- **Products simulator:** every product a store can sell side by side, with your own cost and price per quality
-- **Daily stock:** how many units your stores sell in a day, so you buy or produce the right amount
-- **Market Pulse:** saturation and the average retail price, with their trend
+- **What to sell:** the best products for your own stores, ranked by **PPHPL** (profit per hour per level) across every quality
+- **What to pay:** the highest price at which a product still makes money
+- **What-if simulator:** every product a store can sell side by side, with your own cost and price per quality
+- **Daily supply:** how many units your stores sell in a day, and a shopping list for the days you choose
+- **Market Pulse** (extension): saturation and the average retail price, with their trend
 
 Your company values (economy phase, admin overhead including your COO, sales bonus including your CMO, total store levels) are filled in from the game in the extension, or typed once on the website.
 
-![Sim Companies top retail calculator ranking the most profitable grocery products by profit per hour per level]({{ '/assets/top-retail-calculator.png' | relative_url }})
+![Sim Companies store planner with the best products to sell, the highest price to pay and a shopping list]({{ '/assets/store-planner.png' | relative_url }})
 
-![Sim Companies retail calculator with profit per minute, Market Pulse and saturation]({{ '/assets/retail-helper.png' | relative_url }})
+![Sim Companies retail calculator warning that a price loses money, with daily supply and Market Pulse]({{ '/assets/retail-helper.png' | relative_url }})
 
 ## Use it
 
-- **On a computer:** install the extension for [Chrome, Edge, Brave or Opera](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/). The retail panels open on the store's page in the game.
-- **On a phone:** open [SimCo Manager Web](https://api.simcomanager.dpdns.org/web/): [retail calculator](https://api.simcomanager.dpdns.org/web/#/retail/calc), [most profitable products](https://api.simcomanager.dpdns.org/web/#/retail/top), [products simulator](https://api.simcomanager.dpdns.org/web/#/retail/simulator), [store planner](https://api.simcomanager.dpdns.org/web/#/retail/planner), [daily stock](https://api.simcomanager.dpdns.org/web/#/retail/needs).
+- **On a computer:** install the extension for [Chrome, Edge, Brave or Opera](https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/simco-manager/). The Retail Helper opens on your store's page in the game; the Store Planner works on any page.
+- **On a phone:** open [SimCo Manager Web](https://api.simcomanager.dpdns.org/web/): [retail calculator](https://api.simcomanager.dpdns.org/web/#/retail/calc), [most profitable products](https://api.simcomanager.dpdns.org/web/#/retail/top), [products simulator](https://api.simcomanager.dpdns.org/web/#/retail/simulator), [store planner](https://api.simcomanager.dpdns.org/web/#/retail/planner), [daily supply](https://api.simcomanager.dpdns.org/web/#/retail/needs).
 
-Core tools are free; some calculations need a Plus or Pro plan.
+In the extension the Retail Helper is free, Market Pulse needs Plus and the Store Planner needs Pro. On the website daily supply is free, the retail calculator needs Plus and the other retail pages need Pro. [Pro can be earned for free]({{ '/#plans' | relative_url }}).
 
 ## FAQ
 

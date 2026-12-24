@@ -22,7 +22,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/financials-helper.png
+      image: /assets/overview.png
 
 # Developer files that are not part of the website
 exclude:

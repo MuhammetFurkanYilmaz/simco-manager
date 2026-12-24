@@ -43,5 +43,9 @@ Settings stay in the browser. Some panels are calculated on the SimCo Manager se
 ## More
 
 - [Full feature overview and FAQ](https://muhammetfurkanyilmaz.github.io/simco-manager/)
+- [Sim Companies retail calculator](https://muhammetfurkanyilmaz.github.io/simco-manager/sim-companies-retail-calculator/): what to sell, at which price, and daily supply
+- [Sim Companies production calculator](https://muhammetfurkanyilmaz.github.io/simco-manager/sim-companies-production-calculator/): cost, break-even prices, make or buy
+- [Sim Companies market prices](https://muhammetfurkanyilmaz.github.io/simco-manager/sim-companies-market-prices/): price charts, VWAP and alerts
+- [Turkish page](https://muhammetfurkanyilmaz.github.io/simco-manager/sim-companies-eklentisi/)
 - [Community thread on r/SimCompanies](https://www.reddit.com/r/SimCompanies/comments/1y0ul3m/simco_manager_is_now_on_the_chrome_web_store_and/)
 - Support and bug reports: the feedback panel inside the extension

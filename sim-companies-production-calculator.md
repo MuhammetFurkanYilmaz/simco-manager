@@ -4,7 +4,7 @@ description: >-
   Sim Companies production calculator: cost per unit, profit per hour, break-even prices,
   contract or market selling, upgrade payback and make-or-buy for a whole production chain.
 permalink: /sim-companies-production-calculator/
-image: /assets/production-helper-summary.png
+image: /assets/overview.png
 ---
 
 # Sim Companies Production Calculator
@@ -23,11 +23,13 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 - **Most profitable production:** every product of a building, ranked by profit per level per hour
 - **Forest nursery:** cost, profit and growing time of a tree at every quality
 
-![Sim Companies production calculator for crude oil with profit per hour and whether an upgrade pays off]({{ '/assets/production-helper-summary.png' | relative_url }})
+In the game, the Production Helper with its details, and the Production Chain:
 
-![Sim Companies production cost, exchange and contract profit, break-even prices and upgrade projection]({{ '/assets/production-helper-details.png' | relative_url }})
-
-![Sim Companies production chain planner with make or buy for every input]({{ '/assets/production-chain.png' | relative_url }})
+<p align="center">
+  <img src="{{ '/assets/production-helper-summary.webp' | relative_url }}" alt="Sim Companies production calculator for crude oil with profit per hour and whether an upgrade pays off" width="250" height="440">
+  <img src="{{ '/assets/production-helper-details.webp' | relative_url }}" alt="Sim Companies production cost, exchange and contract profit, break-even prices and upgrade projection" width="250" height="471">
+  <img src="{{ '/assets/production-chain.webp' | relative_url }}" alt="Sim Companies production chain planner with make or buy for every input" width="250" height="501">
+</p>
 
 ## Use it
 

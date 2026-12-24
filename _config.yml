@@ -1,5 +1,5 @@
 # GitHub Pages (Jekyll) settings for https://muhammetfurkanyilmaz.github.io/simco-manager/
-# The page itself is README.md. The theme's layout calls {% seo %} and _includes/head-custom.html.
+# The page itself is README.md; _layouts/default.html draws it (dark, own look) and includes head-custom.html.
 
 title: SimCo Manager
 tagline: Sim Companies browser extension for Chrome and Firefox

@@ -1,5 +1,10 @@
-<!-- Added to <head> by the Primer theme. Facts here must match README.md, PRIVACY.md and STORE_LISTING.md. -->
-<link rel="icon" type="image/png" href="{{ '/assets/icon-1024.png' | relative_url }}">
+{% comment %} Included by _layouts/default.html. Facts here must match README.md. {% endcomment %}
+<link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/icon-64.png' | relative_url }}">
+{% if page.url == "/" or page.url == "/index.html" or page.lang == "tr" %}
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="tr" href="{{ '/sim-companies-eklentisi/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,7 +27,7 @@
     "https://addons.mozilla.org/en-US/firefox/addon/simco-manager/"
   ],
   "image": "https://muhammetfurkanyilmaz.github.io/simco-manager/assets/overview.png",
-  "screenshot": "https://muhammetfurkanyilmaz.github.io/simco-manager/assets/store-planner.png",
+  "screenshot": "https://muhammetfurkanyilmaz.github.io/simco-manager/assets/overview.png",
   "offers": {
     "@type": "Offer",
     "price": "0",

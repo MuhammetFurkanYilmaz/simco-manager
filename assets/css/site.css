@@ -1,0 +1,94 @@
+/* Look of the public pages: the game's neutral dark greys and its green, small radii. The pages are
+   the repository's Markdown files; site.js only rearranges what is already there. */
+:root { color-scheme: dark; --bg: #1e1e1e; --bar: #171717; --card: #272727; --line: #3b3b3b; --text: #e4e4e4; --dim: #a9a9a9; --link: #6cb8e0; --green: #3f7f28; --green-up: #4b9430; --ok: #7cc65f; --amber: #f5a81c; --r: 4px; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 2px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 8px; top: 8px; z-index: 20; background: var(--bar); padding: 8px 12px; }
+
+.bar { position: sticky; top: 0; z-index: 10; background: var(--bar); border-bottom: 1px solid var(--line); }
+.bar-in { max-width: 1180px; margin: 0 auto; padding: 0 20px; min-height: 56px; display: flex; align-items: center; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: var(--text); white-space: nowrap; }
+.brand:hover { text-decoration: none; }
+.bar nav { margin-left: auto; display: flex; gap: 4px; }
+.bar nav a { color: var(--text); padding: 8px 12px; border-radius: var(--r); }
+.bar nav a:hover { background: var(--card); text-decoration: none; }
+
+.page { max-width: 1180px; margin: 0 auto; padding: 32px 20px 56px; }
+.page.has-toc { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 44px; }
+main { min-width: 0; }
+.guide { max-width: 800px; margin: 0 auto; }
+.toc { font-size: 14.5px; }
+.toc-in { position: sticky; top: 76px; max-height: calc(100vh - 96px); overflow-y: auto; scrollbar-width: thin; }
+.toc a { display: block; padding: 4px 10px; color: var(--dim); border-radius: var(--r); }
+.toc a:hover { color: var(--text); background: var(--card); text-decoration: none; }
+.toc a.on { color: var(--text); background: var(--card); }
+
+h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
+h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 16px; }
+h2 { font-size: 27px; margin: 64px 0 16px; }
+h3 { font-size: 21px; margin: 0 0 10px; }
+h4 { font-size: 17px; margin: 28px 0 8px; }
+p { margin: 0 0 14px; }
+.home > h1 + p { font-size: 19px; }
+hr { display: none; }
+code { background: #333; padding: 1px 5px; border-radius: 3px; font-size: .9em; }
+ul { padding-left: 22px; margin: 0 0 14px; }
+li { margin: 5px 0; }
+ul.checks { list-style: none; padding: 0; }
+ul.checks > li { position: relative; padding-left: 26px; }
+ul.checks > li::before { content: ""; position: absolute; left: 5px; top: .42em; width: 6px; height: 11px; border: solid var(--ok); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+.btn { display: inline-block; padding: 10px 18px; border-radius: var(--r); border: 1px solid #555; background: var(--card); color: #fff; font-weight: 600; }
+.btn:hover { background: #333; text-decoration: none; }
+.btn-main { background: var(--green); border-color: var(--green); }
+.btn-main:hover { background: var(--green-up); }
+.install { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 8px; }
+.install-note { color: var(--dim); font-size: 14px; }
+
+img { max-width: 100%; height: auto; }
+main p[align="center"] { text-align: center; }
+main p img, .media img { border: 1px solid var(--line); border-radius: var(--r); vertical-align: top; margin: 4px; }
+.zoom { padding: 0; border: 0; background: none; cursor: zoom-in; max-width: 100%; font: inherit; }
+
+.tool { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 24px 26px; margin: 0 0 20px; }
+.tool > :last-child, .tool .words > :last-child { margin-bottom: 0; }
+.tool.side { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 30px; align-items: start; }
+.tool .media { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 8px; }
+.tool.side .media { max-width: 400px; }
+.tool .media.pair { margin-top: 16px; }
+.tag { display: inline-block; margin-left: 10px; padding: 1px 9px; border-radius: var(--r); font-size: 13px; font-weight: 600; vertical-align: 3px; border: 1px solid #5a5a5a; color: var(--dim); }
+.tag-plus { border-color: #4a86a6; color: #8fd0f2; }
+.tag-pro { border-color: #9a7120; color: #ffc65c; }
+
+.scroll { overflow-x: auto; margin: 0 0 18px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--dim); font-weight: 600; font-size: 14px; }
+details { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); margin: 0 0 8px; padding: 0 18px; }
+summary { cursor: pointer; padding: 13px 0; }
+details[open] { padding-bottom: 14px; }
+details br:first-of-type { display: none; }
+
+footer { background: var(--bar); border-top: 1px solid var(--line); color: var(--dim); font-size: 14.5px; }
+.foot-in { max-width: 1180px; margin: 0 auto; padding: 24px 20px 32px; }
+
+dialog { border: 1px solid var(--line); background: var(--bar); padding: 0; max-width: 96vw; max-height: 94vh; overflow: auto; border-radius: var(--r); }
+html:has(dialog[open]) { overflow: hidden; }
+.close { position: sticky; top: 0; left: 0; z-index: 1; display: block; margin-left: auto; width: 44px; height: 44px; border: 0; background: var(--bar); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+dialog::backdrop { background: rgba(0, 0, 0, .8); }
+dialog img { display: block; max-width: none; cursor: zoom-out; }
+dialog img.tall { max-width: 100%; }
+
+@media (max-width: 960px) { .page.has-toc { display: block; } .toc { display: none; } }
+@media (max-width: 720px) {
+  .tool.side { display: block; } .tool.side .media { max-width: none; margin-top: 16px; }
+  .tool { padding: 18px 16px; } h2 { margin-top: 48px; }
+  .bar-in { flex-wrap: wrap; gap: 0 12px; padding: 8px 14px; } .bar nav { margin-left: -8px; } .bar nav a { padding: 6px 8px; }
+  html { scroll-padding-top: 96px; } .page { padding: 22px 14px 40px; } .btn { padding: 11px 16px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

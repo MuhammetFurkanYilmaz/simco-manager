@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% assign tr = false %}{% if page.lang == "tr" %}{% assign tr = true %}{% endif %}
+{% assign home = false %}{% if page.url == "/" or page.url == "/index.html" or tr %}{% assign home = true %}{% endif %}
+{% capture top %}{% if tr %}{{ '/sim-companies-eklentisi/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}{% endcapture %}
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1a1a1a">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% include head-custom.html %}
+</head>
+<body>
+<a class="skip" href="#main">{% if tr %}İçeriğe geç{% else %}Skip to content{% endif %}</a>
+{% capture install %}<p class="install"><a class="btn btn-main" href="https://chromewebstore.google.com/detail/mhfcldjjadgfcjbnijcdnfndbeemnahn">{% if tr %}Chrome'a ekle{% else %}Add to Chrome{% endif %}</a> <a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/simco-manager/">{% if tr %}Firefox'a ekle{% else %}Add to Firefox{% endif %}</a> <a class="btn" href="https://api.simcomanager.dpdns.org/web/">{% if tr %}Telefonda aç{% else %}Open on your phone{% endif %}</a></p>
+<p class="install-note">{% if tr %}Edge, Brave, Opera ve Vivaldi de Chrome mağazasından kurar.{% else %}Edge, Brave, Opera and Vivaldi install from the Chrome store too.{% endif %}</p>{% endcapture %}
+<header class="bar"><div class="bar-in">
+<a class="brand" href="{{ top | strip }}"><img src="{{ '/assets/icon-64.png' | relative_url }}" alt="" width="28" height="28">SimCo Manager</a>
+<nav aria-label="{% if tr %}Menü{% else %}Menu{% endif %}">
+{% if tr %}<a href="{{ top | strip }}#ozellikler">Özellikler</a><a href="{{ top | strip }}#planlar">Planlar</a><a href="{{ top | strip }}#sss">Sorular</a><a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>
+{% else %}<a href="{{ top | strip }}#features">Features</a><a href="{{ top | strip }}#plans">Plans</a><a href="{{ top | strip }}#faq">FAQ</a><a href="{{ '/sim-companies-eklentisi/' | relative_url }}" lang="tr" hreflang="tr">Türkçe</a>
+{% endif %}</nav></div></header>
+<div class="page">
+<main id="main" class="{% if home %}home{% else %}guide{% endif %}">
+{% if content contains '<!-- badges -->' %}{% assign a = content | split: '<!-- badges -->' %}{% assign b = a[1] | split: '<!-- /badges -->' %}{% assign c = b[1] | split: '<!-- lang -->' %}{% assign d = c[1] | split: '<!-- /lang -->' %}{{ a[0] }}{{ c[0] }}{{ install }}{{ d[1] }}{% else %}{{ content }}{% endif %}
+</main>
+</div>
+<footer><div class="foot-in">
+{{ install }}
+<p>{% if tr %}<a href="https://api.simcomanager.dpdns.org/changelog">Sürüm notları</a> · <a href="https://api.simcomanager.dpdns.org/privacy">Gizlilik</a> · <a href="https://patreon.com/Furkan1">Patreon</a><br>SimCo Manager, Sim Companies tarafından yapılmamıştır ve onunla bağlantılı değildir.{% else %}<a href="{{ '/sim-companies-retail-calculator/' | relative_url }}">Retail calculator</a> · <a href="{{ '/sim-companies-production-calculator/' | relative_url }}">Production calculator</a> · <a href="{{ '/sim-companies-market-prices/' | relative_url }}">Market prices</a> · <a href="https://api.simcomanager.dpdns.org/changelog">Changelog</a> · <a href="https://api.simcomanager.dpdns.org/privacy">Privacy</a> · <a href="https://patreon.com/Furkan1">Patreon</a><br>SimCo Manager is not made by or affiliated with Sim Companies.{% endif %}</p>
+</div></footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

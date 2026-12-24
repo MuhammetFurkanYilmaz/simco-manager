@@ -4,7 +4,7 @@ description: >-
   Sim Companies market prices for every product and quality: VWAP, the last trade, price charts,
   cheap or expensive badges on the exchange, contract prices and price alerts.
 permalink: /sim-companies-market-prices/
-image: /assets/exchange-chart.png
+image: /assets/overview.png
 ---
 
 # Sim Companies Market Prices and Charts
@@ -21,9 +21,15 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 - **Price alerts** (extension): a sound and a notice when a product's price drops to your target while the game is open
 - **Realm statistics:** how many buildings of each kind the realm has, and the economy phase
 
-![Sim Companies exchange with Cheap and Expensive VWAP badges next to the listing prices]({{ '/assets/vwap-market-analysis.png' | relative_url }})
+In the game, the badges on the exchange and the price chart:
 
-![Sim Companies price chart with candles, volume, economy phases and the last trade of every quality]({{ '/assets/exchange-chart.png' | relative_url }})
+<p align="center">
+  <img src="{{ '/assets/vwap-market-analysis.webp' | relative_url }}" alt="Sim Companies exchange with Cheap and Expensive VWAP badges next to the listing prices" width="720" height="530">
+</p>
+
+<p align="center">
+  <img src="{{ '/assets/exchange-chart.webp' | relative_url }}" alt="Sim Companies price chart with candles, volume, economy phases and the last trade of every quality" width="760" height="476">
+</p>
 
 All of this is free.
 

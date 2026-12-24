@@ -58,7 +58,7 @@
     const fit = (img, cap) => {
       const w = Number(img.getAttribute("width"));
       const h = Number(img.getAttribute("height"));
-      if (w && h) img.style.width = `${Math.round(Math.min(w, (cap * w) / h))}px`;
+      if (w && h) img.style.width = `${Math.round(Math.max(Math.min(w, (cap * w) / h), Math.min(w, 260)))}px`;
     };
     const narrow = small.every((i) => Number(i.getAttribute("width")) <= 440);
     if (pictures.length === 1 && narrow) {
@@ -98,8 +98,10 @@
     const seen = new IntersectionObserver((entries) => {
       for (const e of entries) {
         const a = links.get(e.target);
-        a.classList.toggle("on", e.isIntersecting);
+        a.classList.remove("on");
         if (!e.isIntersecting) continue;
+        for (const other of links.values()) other.classList.remove("on");
+        a.classList.add("on");
         const [top, end] = [a.offsetTop, a.offsetTop + a.offsetHeight];
         if (top < list.scrollTop || end > list.scrollTop + list.clientHeight) list.scrollTop = top - list.clientHeight / 2;
       }

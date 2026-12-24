@@ -161,7 +161,7 @@ Düzenli alıcıların ve satıcıların tek listede. `4x250` gibi parçalı gö
 </p>
 
 <p align="center">
-  <img src="{{ '/assets/contract-suppliers.webp' | relative_url }}" alt="Tedarikçiler sekmesi: olağan teslimat, bugün gelen ve bekleyen teklifler" width="720" height="611" loading="lazy">
+  <img src="{{ '/assets/contract-suppliers.webp' | relative_url }}" alt="Tedarikçiler sekmesi: olağan teslimat, bugün gelen ve bekleyen teklifler" width="492" height="418" loading="lazy">
 </p>
 
 #### Satış Ofisi Planlayıcı · Ücretsiz
@@ -189,7 +189,7 @@ Listede her binayı kendin kurmanın maliyeti ve kazandığın süre görünür.
 ### 💰 Finansal Yardımcı · Ücretsiz
 Önce tek satır: kârda mısın, önceki döneme göre ne değişti.
 
-- ✅ **Şimdiki** muhasebe günü, son **gün** ya da son **hafta**
+- ✅ **Güncel** muhasebe günü, son **gün** ya da son **hafta**
 - ✅ Gelir, brüt, faaliyet ve net kâr, nakit, alacak ve stok
 - ✅ Geniş görünümde gelir tablosu, nakit hareketi, bilanço, oranlar ve işlemler
 - ✅ Zarar, eriyen nakit, yüksek stok ve yüksek ücret uyarıları
@@ -305,9 +305,9 @@ Paylaşmak için tek bağlantı: **[api.simcomanager.dpdns.org/get](https://api.
 
 ## 🔒 İzinler ve gizlilik
 
-- **Okur, oynayan sensin.** Açtığın oyun sayfalarını ve oyunun kendi verisini mevcut oturumunla okur. Düğmesine bastığında bir formu açıp doldurabilir; hiçbir şeyi göndermez, almaz, satmaz, kabul etmez.
+- **Eklenti okur, sen oynarsın.** Açtığın oyun sayfalarını ve oyunun kendi verisini mevcut oturumunla okur. Düğmesine bastığında bir formu açıp doldurabilir; hiçbir şeyi göndermez, almaz, satmaz, kabul etmez.
 - **Siteler:** Yalnız `simcompanies.com`'da çalışır. Kendi sunucusuyla (`api.simcomanager.dpdns.org`) ve piyasa fiyatları, bölge istatistikleri, ekonomi dönemleri ve yönetici araması için `api.simcotools.com` ile konuşur.
-- **`storage`** ayarlarını, uyarılarını ve önbellekleri tarayıcında tutar. **`alarms`** ve **`notifications`** bina alarmları ve yinelenen istekler içindir.
+- **`storage`** ayarlarını, uyarılarını ve önbellekleri tarayıcında tutar. **`alarms`** ve **`notifications`** bina alarmları ve başarısız olan istekleri yeniden denemek içindir.
 - **Hesaplar:** Bazı paneller sunucuda hesaplanır. Sunucu gereken oyun sayılarını anonim bir kurulum kimliğiyle alır ve saklamaz. Telefonunu bağlarsan şirket değerlerin sitede görünsün diye sunucuda saklanır; silebilirsin.
 - **Pro denemesi** şirketinin kimliğini ve adını gönderir, çünkü her şirkete bir kez verilir.
 - **Hata raporları ve kullanım istatistiği** sen açana kadar kapalıdır. İstatistikler; satış, kontrat ve restoran gibi oyun verilerini de taşır; şirket, bina ya da oyuncu kimliği içermez.
@@ -356,7 +356,7 @@ Magnates ve Entrepreneurs'te bütün araçlarla. Challenge realm'inde daha az ar
 </details>
 
 <details>
-<summary><strong>Nasıl hata bildirir ya da özellik isterim?</strong></summary>
+<summary><strong>Hata bildirimi ya da özellik isteği nasıl gönderilir?</strong></summary>
 <br>
 Eklentideki <strong>Bana Geri Bildirim Gönder</strong> panelinden; yanıt panelin <strong>Gelenler</strong> sekmesine düşer.
 </details>

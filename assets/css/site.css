@@ -83,10 +83,11 @@ html:has(dialog[open]) { overflow: hidden; }
 dialog::backdrop { background: rgba(0, 0, 0, .8); }
 dialog img { display: block; max-width: none; cursor: zoom-out; }
 dialog img.tall { max-width: 100%; }
+@media (min-width: 721px) { dialog img { max-width: 100%; } }
 
 @media (max-width: 960px) { .page.has-toc { display: block; } .toc { display: none; } }
 @media (max-width: 720px) {
-  .tool.side { display: block; } .tool.side .media { max-width: none; margin-top: 16px; }
+  .tool.side { display: block; } .tool.side .media { max-width: none; margin-top: 16px; } .tool.side .zoom { width: min(100%, 348px); } .tool.side .media img { width: 100% !important; margin: 0; }
   .tool { padding: 18px 16px; } h2 { margin-top: 48px; }
   .bar-in { flex-wrap: wrap; gap: 0 12px; padding: 8px 14px; } .bar nav { margin-left: -8px; } .bar nav a { padding: 6px 8px; }
   html { scroll-padding-top: 96px; } .page { padding: 22px 14px 40px; } .btn { padding: 11px 16px; }

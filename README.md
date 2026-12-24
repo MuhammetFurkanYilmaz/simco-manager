@@ -1,4 +1,4 @@
-# SimCo Manager — Sim Companies Browser Extension for Chrome & Firefox
+# SimCo Manager: Sim Companies Browser Extension for Chrome & Firefox
 
 <!-- badges -->
 
@@ -199,7 +199,7 @@ Your regular buyers and sellers in one list.
 </p>
 
 <p align="center">
-  <img src="assets/contract-suppliers.webp" alt="Suppliers tab with the usual delivery, today's delivery, last price and waiting offers" width="720" height="611" loading="lazy">
+  <img src="assets/contract-suppliers.webp" alt="Suppliers tab with the usual delivery, today's delivery, last price and waiting offers" width="492" height="418" loading="lazy">
 </p>
 
 #### Sales Office Planner · Free
@@ -387,7 +387,7 @@ Plus and Pro are also on [Patreon](https://patreon.com/Furkan1).
 
 ## 🌍 Supported Languages
 
-The extension follows the language of your game: 🇬🇧 English · 🇹🇷 Turkish · 🇩🇪 German · 🇫🇷 French · 🇮🇹 Italian · 🇪🇸 Spanish · 🇵🇹 Portuguese · 🇵🇱 Polish · 🇨🇿 Czech · 🇯🇵 Japanese · 🇨🇳 Chinese (Simplified) · 🇹🇼 Chinese (Traditional)
+The extension follows the language of your game: English · Turkish · German · French · Italian · Spanish · Portuguese · Polish · Czech · Japanese · Chinese (Simplified) · Chinese (Traditional)
 
 ---
 

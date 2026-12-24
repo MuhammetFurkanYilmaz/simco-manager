@@ -25,7 +25,7 @@ It works inside the game as a browser extension for [Chrome](https://chromewebst
 
 Your company values (economy phase, admin overhead including your COO, sales bonus including your CMO, total store levels) are filled in from the game in the extension, or typed once on the website.
 
-In the game, the Store Planner (left) and the Retail Helper (right):
+In the game, the Store Planner and then the Retail Helper:
 
 <p align="center">
   <img src="{{ '/assets/store-planner.webp' | relative_url }}" alt="Sim Companies store planner with the best products to sell, the highest price to pay and a shopping list" width="340" height="966">

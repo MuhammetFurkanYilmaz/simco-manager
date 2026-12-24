@@ -133,7 +133,7 @@ Type a price and a quantity on your store's page and see if the sale makes money
 - ✅ A note when executives in training lower your margin
 
 <p align="center">
-  <img src="assets/retail-helper.webp" alt="Sim Companies retail calculator warning that a price loses money and that the exchange would earn more, with daily supply and Market Pulse" width="320" height="907" loading="lazy">
+  <img src="assets/retail-helper.webp" alt="Sim Companies retail calculator showing a profitable sale, profit per minute and hour, daily supply, Market Pulse and store against exchange" width="320" height="750" loading="lazy">
 </p>
 
 ---

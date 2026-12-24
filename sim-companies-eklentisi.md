@@ -114,7 +114,7 @@ Mağaza sayfasında fiyatı ve miktarı yaz, satışın kazandırıp kazandırma
 - ✅ Eğitimdeki yöneticiler marjını düşürüyorsa not
 
 <p align="center">
-  <img src="{{ '/assets/retail-helper.webp' | relative_url }}" alt="Perakende Yardımcısı: zarar ettiren fiyat uyarısı, borsa karşılaştırması ve günlük arz" width="320" height="907" loading="lazy">
+  <img src="{{ '/assets/retail-helper.webp' | relative_url }}" alt="Perakende Yardımcısı: kârlı satış, dakikalık ve saatlik kâr, günlük arz, Pazar Nabzı ve borsa karşılaştırması" width="320" height="750" loading="lazy">
 </p>
 
 <a id="borsa-fiyatlari"></a>

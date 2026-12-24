@@ -29,7 +29,7 @@ In the game, the Store Planner and then the Retail Helper:
 
 <p align="center">
   <img src="{{ '/assets/store-planner.webp' | relative_url }}" alt="Sim Companies store planner with the best products to sell, the highest price to pay and a shopping list" width="340" height="966">
-  <img src="{{ '/assets/retail-helper.webp' | relative_url }}" alt="Sim Companies retail calculator warning that a price loses money, with daily supply and Market Pulse" width="340" height="963">
+  <img src="{{ '/assets/retail-helper.webp' | relative_url }}" alt="Sim Companies retail calculator showing a profitable sale, daily supply, Market Pulse and store against exchange" width="340" height="797">
 </p>
 
 ## Use it
